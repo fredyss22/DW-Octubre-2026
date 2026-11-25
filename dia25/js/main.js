@@ -37,11 +37,11 @@
 // Añade al objeto alumno un método que imprima el nombre completo (nombre + apellido) del alumno por consola.
 
 let alumno = {
-    
-    nombre : 'Alex',
+
+    nombre: 'Alex',
     apellido: 'Tintor',
-    edad : '80',
-    curso:'Diseño web',
+    edad: '80',
+    curso: 'Diseño web',
 
 }
 
@@ -52,7 +52,7 @@ console.log(alumno.curso);
 
 //decontrucción
 
-const {nombre, apellido, curso} = alumno;
+const { nombre, apellido, curso } = alumno;
 
 console.log(nombre);
 console.log(apellido);
@@ -60,30 +60,77 @@ console.log(curso);
 
 //Función imprimir
 
-alumno = {nombre : 'Timmy', 
-    apellido : 'García', 
-    curso : 'Programador',
+alumno = {
+    nombre: 'Timmy',
+    apellido: 'García',
+    curso: 'Programador',
 
-    imprimir : function(){
+    imprimir: function () {
         return `${this.nombre} ${this.apellido}`
     }
 
 };
 
-console.log("El nombre completo es "+ alumno.imprimir());
+console.log("El nombre completo es " + alumno.imprimir());
 
 
 // spread
 
 const marcas = ['Lamborghini', 'Ferrari', 'Rolls-Royce', 'McLaren'];
-const masMarcas = [...marcas, 'Mercedes-Benz','Porsche','Aston Martin'];
+const masMarcas = [...marcas, 'Mercedes-Benz', 'Porsche', 'Aston Martin'];
 
 console.log(masMarcas);
 
-// juntar Arrays
+//juntar Arrays
 
-// const = ['html','css','','' ]; 
-// const = [ '','','',]; 
-// const = [ '',''] ; 
+const array1 = ['html', 'css', 'js', 'python'];
+const array2 = ['Visual Studio Code', 'PyCharm', 'Android Studio'];
+const array3 = ['Frontend', 'Backend'];
 
-console.log
+const arrayUnion = [...array1, ...array2, ...array3]
+
+console.log(arrayUnion)
+
+// funcion
+
+function sumar(...numeros) {
+    let total = 0;
+    let i = 0;
+
+    while (i < numeros.length) {
+
+        total = total + numeros[i];
+        i = i + 1;
+    }
+
+    return total;
+
+}
+
+console.log(sumar(1, 2, 3));
+
+console.log(sumar(1, 3))
+
+
+//array
+
+const dias = ['Lunes ', 'martes', 'miércoles', 'jueves', 'viernes'];
+const [primerValor, ...restoDias] = dias;
+
+console.log(primerValor);
+console.log(restoDias)
+
+
+//html
+
+const lista = document.getElementById('lista');
+for (let i = 0; i < 5; i++) {
+
+    const li = document.createElement('li');
+    li.textContent = `Item ${i + 1}`;
+    li.addEventListener('click', () => {
+        li.remove();
+    })
+    lista.appendChild(li);
+
+}
