@@ -35,3 +35,15 @@ boton5.addEventListener('click', () => {
         ventana.location.href= 'https://www.google.com';
     }
 });
+
+
+const boton = document.querySelectorAll(".numeros")
+
+button.addEventListener("click", () => {
+    const numeros2 = document.querySelectorAll(".contenedor div");
+    numeros2.forEach((numeros) => {
+        const randomNum = Math.floor(Math.random() * 100) + 1;
+        numeros.textContent = randomNum;
+    });
+});
+

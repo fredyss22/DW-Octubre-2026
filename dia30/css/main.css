@@ -1,26 +1,21 @@
+.contenedor{
+    display: flex;
+    align-items: center;
+}
+
 .contenedor div{
     width: 100px;
     height: 100px;
     text-align: center;
     padding: 50px;
+    background-color: rgb(247, 247, 247);
+    border: 1px solid black;
+    color: black;
+    display: flex;
+
 }
 
-.uno{
-    background-color: aqua;
-}
-
-.dos{
-    background-color: rgb(27, 218, 49);
-}
-
-.tres{
-    background-color: rgb(133, 21, 164);
-}
-
-.cuatro{
-    background-color: rgb(224, 171, 47);
-}
-
-.cinco{
-    background-color: rgb(180, 15, 70);
+button{
+    background-color: blue;
+    width: 150px;
 }
