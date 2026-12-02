@@ -1,16 +1,16 @@
-function Obtenerpares (){
+function Obtenerpares() {
 
     const pares = [];
 
-    for(let i=0; i <= 100; i++){
+    for (let i = 0; i <= 100; i++) {
 
-        if (i%2 === 0 ){
-        
-         pares.unshift(i);
-            
+        if (i % 2 === 0) {
+
+            pares.unshift(i);
+
         }
-        
-        
+
+
     }
 
     return pares;
@@ -19,40 +19,42 @@ function Obtenerpares (){
 
 console.log(Obtenerpares());
 
+function hacercuadro() {
 
+    for (let i = 0; i <= 5; i++) {
 
-// function Obtenercuadrado(){
-//     let columna;
-//     const pares = [];
+        let linea = "";
+        for (let j = 0; j <= 5; j++) {
 
-
-//     for( let i = 1; i<=5; i++ ){
-
-//         for(let j = 1; j<=5; j++ ){
-
-//          pares.unshift("*");
-
-//         }
-
-//     }
-
-//     return pares;
-// }
-
-// console.log(Obtenercuadrado());
-const cuadrado = [];
-for( let i = 1; i<=5; i++ ){
-
-    cuadrado [i] = [];
-    for(let j = 1; j<=5; j++ ){
-
-        cuadrado[i][j] = cuadrado.push(`*`);
-
-        console.log([j])
+            linea += "*";
+        }
+        console.log(linea)
 
     }
-    console.log([i])
-
 
 }
-    console.log(cuadrado)
+
+hacercuadro();
+
+
+function hacercuadro2() {
+
+    for (let i = 0; i <= 5; i++) {
+
+        let linea = "";
+        for (let j = 0; j <= 5; j++) {
+
+            if (i == 0 || i == 5 - 1 || j == 0 || j == 5 - 1) {
+                linea += "*";
+
+            } else {
+                linea += "  ";
+            }
+        }
+        console.log(linea)
+
+    }
+
+}
+
+hacercuadro2();
