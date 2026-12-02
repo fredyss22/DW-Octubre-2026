@@ -1,0 +1,26 @@
+.contenedor div{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    padding: 50px;
+}
+
+.uno{
+    background-color: aqua;
+}
+
+.dos{
+    background-color: rgb(27, 218, 49);
+}
+
+.tres{
+    background-color: rgb(133, 21, 164);
+}
+
+.cuatro{
+    background-color: rgb(224, 171, 47);
+}
+
+.cinco{
+    background-color: rgb(180, 15, 70);
+}
