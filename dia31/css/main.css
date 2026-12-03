@@ -1,0 +1,22 @@
+.contenedor{
+    display: flex;
+    align-items: center;
+}
+
+.contenedor div{
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    padding: 50px;
+    background-color: rgb(247, 247, 247);
+    border: 1px solid black;
+    color: black;
+    display: flex;
+
+}
+
+button{
+    background-color: blue;
+    width: 150px;
+}
+
