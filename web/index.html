@@ -6,12 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Página inicial de Nexusstore">
     <meta property="og:title" content="Nexusstore - Tienda de juegos">
-    <meta property="og:description" content="Encuentra tus juegos">
+    <meta property="og:description" content="Encuentra tus juegos novedades y ofertas">
     <meta property="og:type" content="website">
     <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
-    <meta property="og:image" content="images/">
+    <meta property="og:image" content="images/logo.png">
     <link rel="stylesheet" href="css/main.css">
-    <title>Nexusstore</title>
+    <script src='js/main.js' defer></script>
+    <title>Nexusstore | Tienda de juegos</title>
 </head>
 
 <body>
@@ -19,7 +20,6 @@
         <div class="contenedor-principal">
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
-                <!-- <div class="header-inicio__logo"> -->
                 <div class="header-inicio__izquierda">
                     <a href="index.html" class="header-inicio__logo"><img src="images/logo.png" alt="Logo de la página">
                     </a>
@@ -40,39 +40,32 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton"><img src="images/perfil.jfif" alt="foto de perfíl">
+                    <button class="usuario__boton" type="button" aria-expanded="false">
+                        <img src="images/perfil.jfif" alt="foto de perfil">
                         <span>NeonKarma77</span>
-                        <span class="usuario__flecha">▽</span>
+                        <span class="usuario__opcion" aria-hidden="true">☰</span>
                     </button>
 
                     <div class="usuario__menu">
-                        <a href="#" title="perfil" aria-label="Ir a perfil de usuario">Perfíl</a>
-                        <a href="#" title="Cerrar sesión" aria-label="Cerrar perfíl de usuario">Cerrar sesión</a>
-
+                        <a href="#" title="perfil" aria-label="Ir a perfil de usuario">Perfil</a>
+                        <a href="#" title="Cerrar sesión" aria-label="Cerrar perfil de usuario">Cerrar sesión</a>
                     </div>
                 </div>
             </div>
             <!-- buscador -->
-            <!-- Buscador y carrito: segunda fila -->
             <div class="header-inicio__inferior">
-                <!-- 
-                <section class="buscador"> -->
 
                 <form class="buscador">
-                    <input type="search" class="buscador__campo">
-                    <button type="submit">⌕</button>
-
+                    <input type="search" class="buscador__campo" name="busqueda" aria-label="Buscar juegos">
+                    <button type="submit" aria-label="Buscar">⌕</button>
                 </form>
 
                 <!-- carrito -->
                 <div class="carrito-pago">
 
-                    <a href="carrito.html" class="carrito__boton">Agregar al carrito</a>
+                    <a href="carrito.html" class="carrito__boton">Ir al carrito</a>
                 </div>
-
-
             </div>
-        </div>
         </div>
 
     </header>
@@ -83,27 +76,22 @@
         <div class="contenedor__inicio">
             <h1 class="titulo-inicio">DESTACADOS Y RECOMENDADOS</h1>
             <div class="exhibicion-juego__contenido">
-                <div class="exhibicion-juego__principal">
-                    <img src="images/juegos/blackd.jpg" alt="imagen juego principal">
+                <button class="exhibicion-juego__principal" type="button" aria-label="Ver siguiente imagen">
+                    <img src="images/juegos/fallout1.webp" alt="imagen juego principal">
 
-                </div>
+                </button>
 
                 <!-- imagen grande -->
                 <div class="exhibicion-juego__galeria">
-                    <h2 class="exhibicion-juego__titulo">Nombre del juego</h2>
-                    <div class="exhibicion-juego__miniaturas">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                        <img src="images/juegos/blackd.jpg" alt="imagen juego">
-                    </div>
-
+                    <h2 class="exhibicion-juego__titulo">Fallout 76</h2>
+                    <div class="exhibicion-juego__miniaturas"></div>
                     <div class="exhibicion-juego__compra">
-                        <div class="exhibicion-juego__descuento"><span>-20%</span></div>
+                        <div class="exhibicion-juego__descuento"></div>
                         <div class="exhibicion-juego__precio">
-                            <span class="precio">59.99</span>
+                            <del class="exhibicion-juego__precio-original"></del>
+                            <span class="exhibicion-juego__precio-final"></span>
                         </div>
-                        <button class="exhibicion-juego__boton">AÑADIR AL CARRITO</button>
+                        <button class="exhibicion-juego__boton" type="button">AÑADIR AL CARRITO</button>
                     </div>
 
                 </div>
@@ -113,18 +101,11 @@
             <!-- opciones de juegos -->
             <div class="exhibicion-juego__controles">
 
-                <button class="control-juego control-juego--anterior">
+                <button class="control-juego control-juego--anterior" type="button" aria-label="juego anterior">
                     &#10094;
                 </button>
-
-                <div class="exhibicion-juego__indicadores">
-                    <button class="indicador indicador--activo" aria-label="Juego 1"></button>
-                    <button class="indicador" aria-label="Juego 2"></button>
-                    <button class="indicador" aria-label="Juego 3"></button>
-                    <button class="indicador" aria-label="Juego 4"></button>
-                </div>
-
-                <button class="control-juego control-juego--siguiente">
+                <div class="exhibicion-juego__indicadores"></div>
+                <button class="control-juego control-juego--siguiente" type="button" aria-label="juego siguiente">
                     &#10095;
                 </button>
             </div>
@@ -134,7 +115,7 @@
                 <div class="tarjeta-juego">
                     <img src="images/juegos/blackd.jpg" alt="imagen de juego">
                     <div class="tarjeta-juego__informacion">
-                        <h3 class="tarjeta-juego__accion">ACCIÓN</h3>
+                        <span class="tarjeta-juego__accion">ACCIÓN</span>
                         <h2 class="tarjeta-juego__titulo">Nombre del juego</h2>
                         <p class="tarjeta-juego__descripcion">
                             pequeña descripción del juego
@@ -152,7 +133,7 @@
                 <div class="tarjeta-juego">
                     <img src="images/juegos/blackd.jpg" alt="imagen de juego">
                     <div class="tarjeta-juego__informacion">
-                        <h3 class="tarjeta-juego__aventura">AVENTURA</h3>
+                        <span class="tarjeta-juego__aventura">AVENTURA</span>
                         <h2 class="tarjeta-juego__titulo">Nombre del juego</h2>
                         <p class="tarjeta-juego__descripcion">
                             pequeña descripción del juego
@@ -171,7 +152,7 @@
                 <div class="tarjeta-juego">
                     <img src="images/juegos/blackd.jpg" alt="imagen de juego">
                     <div class="tarjeta-juego__informacion">
-                        <h3 class="tarjeta-juego__deportes">DEPORTES</h3>
+                        <span class="tarjeta-juego__deportes">DEPORTES</span>
                         <h2 class="tarjeta-juego__titulo">Nombre del juego</h2>
                         <p class="tarjeta-juego__descripcion">
                             pequeña descripción del juego
@@ -190,7 +171,7 @@
                 <div class="tarjeta-juego">
                     <img src="images/juegos/blackd.jpg" alt="imagen de juego">
                     <div class="tarjeta-juego__informacion">
-                        <h3 class="tarjeta-juego__estrategia">ESTRATEGIA</h3>
+                        <span class="tarjeta-juego__estrategia">ESTRATEGIA</span>
                         <h2 class="tarjeta-juego__titulo">Nombre del juego</h2>
                         <p class="tarjeta-juego__descripcion">
                             pequeña descripción del juego
@@ -232,7 +213,7 @@
                     </nav>
                 </div>
                 <nav class="pie-pagina__columna">
-                    <h2 class="pie-pagina__titulo">EXPRORAR</h2>
+                    <h2 class="pie-pagina__titulo">EXPLORAR</h2>
                     <ul class="pie-pagina__lista">
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
@@ -240,19 +221,19 @@
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Top ventas globales</a>
+                                aria-label="Ir a pagina top vendas">Top ventas globales</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Ofertas de temporada</a>
+                                aria-label="Ir a pagina ofertas">Ofertas de temporada</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Tarjetas de ragalo</a>
+                                aria-label="Ir a pagina de regalos">Tarjetas de regalo</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Juegos gratuitos</a>
+                                aria-label="Ir a pagina juegos gratuitos">Juegos gratuitos</a>
                         </li>
                     </ul>
                 </nav>
@@ -261,48 +242,48 @@
                     <ul class="pie-pagina__lista">
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Centro de ayuda 24/7</a>
+                                aria-label="Ir a centro de ayuda">Centro de ayuda 24/7</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Política de reembolsos</a>
+                                aria-label="Ir a pagina de políticas de reembolsos">Política de reembolsos</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Estado de servicios</a>
+                                aria-label="Ir a pagina estado de servicios">Estado de servicios</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Activación de claves</a>
+                                aria-label="Ir a pagina Activacion">Activación de claves</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Contacto</a>
+                                aria-label="Ir a pagina contacto">Contacto</a>
                         </li>
                     </ul>
                 </nav>
                 <nav class="pie-pagina__columna">
-                    <h2 class="pie-pagina__titulo">LEGAL Y TERMINOS</h2>
+                    <h2 class="pie-pagina__titulo">LEGAL Y TÉRMINOS</h2>
                     <ul class="pie-pagina__lista">
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Términos del servicio</a>
+                                aria-label="Ir a pagina terminos">Términos del servicio</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Política de privacidad</a>
+                                aria-label="Ir a pagina privacidad">Política de privacidad</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Acuerdo de suscripción</a>
+                                aria-label="Ir a pagina suscripcion">Acuerdo de suscripción</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Preferencias de cookies</a>
+                                aria-label="Ir preferencias cookies">Preferencias de cookies</a>
                         </li>
                         <li class="pie-pagina__elemento">
                             <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Cumplimiento</a>
+                                aria-label="Ir a pagina cumplimiento">Cumplimiento</a>
                         </li>
                     </ul>
                 </nav>

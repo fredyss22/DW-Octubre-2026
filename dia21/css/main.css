@@ -154,6 +154,11 @@ header {
     overflow: hidden;
 }
 
+.buscador:focus-within {
+    border-color: var(--color-verderesalto);
+}
+
+
 .buscador input {
 
     flex: 1;
