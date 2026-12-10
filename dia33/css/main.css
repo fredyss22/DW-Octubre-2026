@@ -1,0 +1,52 @@
+.cuadro{
+
+    width: 20vw;
+    height: 20vw;
+    background-color: rgb(48, 56, 145);
+    border:1px solid black;
+    transition: all 0.5s ease;
+
+}
+
+.rotar{
+    transform: rotate(45deg);
+}
+
+.parrafoAplicado{
+    color: black;
+    transition: color 0.2s ease;
+    font-size: 20px;
+}
+
+
+.cambioColor{
+
+    color: rgb(255, 0, 0);
+}
+
+.cuadro3{
+
+    width: 100px;
+    height: 100px;
+    background-color: rgb(48, 124, 67);
+    border:1px solid black;
+    transform: all 0.5s ease;
+}
+
+.tranformar{
+   
+    width: 200px;
+    height: 200px;
+    transition: transform 0.5s ease;
+}
+
+
+.cuadroCreado{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(random(0, 255)random(0, 255)random(0, 255));
+} 
+
+.numero{
+    float: left;
+}
