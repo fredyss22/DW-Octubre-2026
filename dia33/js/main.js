@@ -40,6 +40,4 @@ crearCuadro.addEventListener('click', () => {
     nuevoDiv.textContent = cantidad ;
     nuevoDiv.appendChild(divNumero);
     cantidad = cantidad + 1;
-
-
 });
