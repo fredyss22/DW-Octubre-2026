@@ -40,9 +40,9 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton"><img src="images/perfil.jfif" alt="foto de perfil">
-                        <span>NeonKarma77</span>
-                        <span class="usuario__flecha">▽</span>
+                    <button class="usuario__boton"> <img src="images/user.webp" alt="foto de perfil">
+                        <span>User123</span>
+                        <span class="usuario__flecha">☰</span>
                     </button>
 
                     <div class="usuario__menu">
@@ -95,10 +95,12 @@
 
                 <!-- vizualización -->
                 <div class="visualizacion-tienda">
-                    <button class="visualizacion-tienda__boton visualizacion-activa" title="ver en cuadrícula">
+                    <button class="visualizacion-tienda__boton visualizacion-tienda__cuadricula visualizacion-activa"
+                        title="ver en cuadrícula" type="button" aria-pressed="true">
                         <span>▦</span>
                     </button>
-                    <button class="visualizacion-tienda__boton" title="ver en fila">
+                    <button class="visualizacion-tienda__boton visualizacion-tienda__fila" title="ver en fila"
+                        type="button" aria-pressed="false">
                         <span>☰</span>
                     </button>
 
@@ -108,114 +110,226 @@
         </div>
 
         <!-- contenido categoría -->
-        <div class="contenedor-pricipal">
+        <div>
             <div class="catalogo">
 
                 <!-- filtro -->
                 <div class="filtros">
                     <h2>FILTRAR</h2>
                     <h3>CATEGORÍAS</h3>
-                    <label><input type="checkbox">AVENTURA</label>
-                    <label><input type="checkbox">ESTRATEGIA</label>
-                    <label><input type="checkbox">SIMULACIÓN</label>
-                    <label><input type="checkbox">ACCIÓN</label>
-                    <label><input type="checkbox">DEPORTES</label>
-                    <label><input type="checkbox">TERROR/MISTERIO</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="aventura">AVENTURA</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="estrategia">ESTRATEGIA</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="simulacion">SIMULACIÓN</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="accion">ACCIÓN</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="deportes">DEPORTES</label>
+                    <label><input type="checkbox" class="filtros__categoria" value="terror">TERROR</label>
                     <h3>PRECIO</h3>
-                    <label><input type="checkbox">0 € - 25 €</label>
-                    <label><input type="checkbox">25 € - 50 €</label>
-                    <label><input type="checkbox">50 € - 100 €</label>
-                    <label><input type="checkbox">Más de 100€</label>
-                    <h3>PLATAFORMAS</h3>
-                    <label><input type="checkbox">WINDOWS</label>
-                    <label><input type="checkbox">MacOS</label>
-                    <label><input type="checkbox">STEAM DECK</label>
+                    <label><input type="checkbox" class="filtros__precio" value="0-25">0 € - 25 €</label>
+                    <label><input type="checkbox" class="filtros__precio" value="25-50">25 € - 50 €</label>
+                    <label><input type="checkbox" class="filtros__precio" value="50-100">50 € - 100 €</label>
+                    <label><input type="checkbox" class="filtros__precio" value="100">Más de 100€</label>
+                    <h3>OFERTAS</h3>
+                    <label><input type="checkbox" class="filtros__ofertas">CON DESCUENTO</label>
+                    <div class="filtros__botones">
+                        <button class="filtros__aplicar" type="button">
+                            APLICAR FILTRO
+                        </button>
+                        <button class="filtros__borrar" type="button">
+                            BORRAR
+                        </button>
+                    </div>
                 </div>
 
                 <!-- columna de juegos -->
                 <div class="catalogo-juegos">
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>29.99</span>
-                            <button>AÑADIR AL CARRITO</button>
-                        </div>
-                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/can.webp" type="image/webp">
+                            <img src="images/juegos/can.jpg" alt="Can 'Em All">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__accion">ACCIÓN</span>
+                            <h2 class="tarjeta-juego__titulo">Can 'Em All</h2>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>39.99</span>
-                            <button>AÑADIR AL CARRITO</button>
-                        </div>
-                    </div>
+                            <div class="tarjeta-juego__precio">
+                                <span class="tarjeta-juego__valor">6.99 €</span>
+                            </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>19.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>49.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/wwe.webp" type="image/webp">
+                            <img src="images/juegos/wwe.avif" alt="WWE 2K26">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__deportes">DEPORTES</span>
+                            <h2 class="tarjeta-juego__titulo">WWE 2K26</h2>
+
+                            <div class="tarjeta-juego__precio">
+                                <span class="tarjeta-juego__valor">69.99 €</span>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>59.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/bio.webp" type="image/webp">
+                            <img src="images/juegos/bio.jpg" alt="BioShock Infinite: Legacy Edition">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__accion">ACCIÓN</span>
+                            <h2 class="tarjeta-juego__titulo">BioShock Infinite: Legacy Edition</h2>
+
+                            <div class="tarjeta-juego__precio">
+
+                                <span class="tarjeta-juego__descuento">-65%</span>
+
+                                <div>
+                                    <del class="tarjeta-juego__precio-original">19.99 €</del>
+                                    <span class=" tarjeta-juego__valor">7 €</span>
+                                </div>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>24.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/jason.webp" type="image/webp">
+                            <img src="images/juegos/jason.jfif" alt="Dead by Daylight: Jason">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__terror">TERROR</span>
+                            <h2 class="tarjeta-juego__titulo">Dead by Daylight: Jason</h2>
+
+                            <div class="tarjeta-juego__precio">
+                                <span class="tarjeta-juego__valor">24.98 €</span>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>34.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/jurassic.webp" type="image/webp">
+                            <img src="images/juegos/jurassic.jpg" alt="Jurassic World Evolution 3">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__simulacion">SIMULACIÓN</span>
+                            <h2 class="tarjeta-juego__titulo">Jurassic World Evolution 3</h2>
+
+                            <div class="tarjeta-juego__precio">
+
+                                <span class="tarjeta-juego__descuento">-50%</span>
+
+                                <div>
+                                    <del class="tarjeta-juego__precio-original">59.99 €</del>
+                                    <span class=" tarjeta-juego__valor">29.99 €</span>
+                                </div>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>49.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/cup.webp" type="image/webp">
+                            <img src="images/juegos/cup.jpg" alt="Cuphead">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__accion">ACCIÓN</span>
+                            <h2 class="tarjeta-juego__titulo">Cuphead</h2>
+
+                            <div class="tarjeta-juego__precio">
+                                <span class="tarjeta-juego__valor">19.99 €</span>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
-                    <div class="juegos">
-                        <img src="" alt="juego">
-                        <h2>Juego</h2>
-                        <div class="juego-info">
-                            <span>69.99</span>
-                            <button>AÑADIR AL CARRITO</button>
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/ensh.webp" type="image/webp">
+                            <img src="images/juegos/ensh.jpg" alt="Enshrouded">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__aventura">AVENTURA</span>
+                            <h2 class="tarjeta-juego__titulo">Enshrouded</h2>
+
+                            <div class="tarjeta-juego__precio">
+                                <span class="tarjeta-juego__valor">39.99 €</span>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
                         </div>
-                    </div>
 
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/wewere.webp" type="image/webp">
+                            <img src="images/juegos/wewere.jpg" alt="We Were Here Tomorrow">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__aventura">AVENTURA</span>
+                            <h2 class="tarjeta-juego__titulo">We Were Here Tomorrow</h2>
+
+                            <div class="tarjeta-juego__precio">
+
+                                <span class="tarjeta-juego__descuento">-20%</span>
+
+                                <div>
+                                    <del class="tarjeta-juego__precio-original">19.99 €</del>
+                                    <span class=" tarjeta-juego__valor">15.99 €</span>
+                                </div>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
+                        </div>
+
+                    </div>
+                    <!-- juego1 -->
+                    <div class="tarjeta-juego">
+                        <picture>
+                            <source srcset="images/juegos/king.webp" type="image/webp">
+                            <img src="images/juegos/king.jpg" alt="Knights of Honor II: Sovereign">
+                        </picture>
+                        <div class="tarjeta-juego__informacion">
+                            <span class="tarjeta-juego__estrategia">ESTRATEGIA</span>
+                            <h2 class="tarjeta-juego__titulo">Knights of Honor II: Sovereign</h2>
+
+                            <div class="tarjeta-juego__precio">
+
+                                <span class="tarjeta-juego__descuento">-80%</span>
+
+                                <div>
+                                    <del class="tarjeta-juego__precio-original">44.99 €</del>
+                                    <span class=" tarjeta-juego__valor">8.99 €</span>
+                                </div>
+                            </div>
+
+                            <button class="tarjeta-juego__boton">AÑADIR AL CARRITO</button>
+                        </div>
+
+                    </div>
+                    <!-- juego1 -->
                 </div>
             </div>
         </div>

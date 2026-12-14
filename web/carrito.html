@@ -39,9 +39,9 @@
                     </nav>
                 </div>
                 <div class="usuario">
-                    <button class="usuario__boton"><img src="images/perfil.jfif" alt="foto de perfil">
-                        <span>NeonKarma77</span>
-                        <span class="usuario__flecha">▽</span>
+                    <button class="usuario__boton"> <img src="images/user.webp" alt="foto de perfil">
+                        <span>User123</span>
+                        <span class="usuario__flecha">☰</span>
                     </button>
 
                     <div class="usuario__menu">
@@ -75,53 +75,33 @@
             <h1 class="carrito__titulo">CARRITO DE COMPRA</h1>
             <div class="carrito__juegos">
 
-                <!-- producto 1 -->
-                <article class="juego-carrito">
-                    <div class="juego-carrito__imagen-contenedor">
-                        <img class="juego-carrito__imagen" src="images/juegos/racing.jpg" alt="juego">
+                <p class="carrito__vacio">
+                    Carrito vacío.
+                </p>
+                <template class="carrito__plantilla">
+                    <article class="juego-carrito">
+                        <div class="juego-carrito__imagen-contenedor">
+                            <picture>
+                                <source type="image/webp">
+                                <img class="juego-carrito__imagen" alt="">
+                            </picture>
 
-                    </div>
-                    <div class="juego-carrito__informacion">
-                        <h2 class="juego-carrito__titulo">
-                            RACING
-                            <span class="juego-carrito__descuento">-20%</span>
-                        </h2>
-                        <p class="juego-carrito__descripcion">
-                            incluye juego + 1 mes
-                        </p>
+                        </div>
+                        <div class="juego-carrito__informacion">
+                            <h2 class="juego-carrito__titulo"></h2>
+                            <span class="juego-carrito__descuento" hidden></span>
+                            <button class="juego-carrito__eliminar" type="button">ELIMINAR</button>
+                        </div>
+                        <div class="juego-carrito__precio">
+                            <del class="tarjeta-juego__precio-original" hidden></del>
+                            <strong class="juego-carrito__valor"></strong>
 
-                    </div>
-                    <div class="juego-carrito__precio">
-                        <strong>23.99</strong>
+                        </div>
 
-                    </div>
+                    </article>
 
-                </article>
-
-                <article class="juego-carrito">
-                    <div class="juego-carrito__imagen-contenedor">
-                        <img class="juego-carrito__imagen" src="images/juegos/racing.jpg" alt="juego">
-
-                    </div>
-                    <div class="juego-carrito__informacion">
-                        <h2 class="juego-carrito__titulo">
-                            RACING
-                        </h2>
-                        <p class="juego-carrito__descripcion">
-                            incluye juego + 1 mes
-
-                        </p>
-
-                    </div>
-                    <div class="juego-carrito__precio">
-                        <strong>49.99</strong>
-
-                    </div>
-
-                </article>
-
+                </template>
             </div>
-
             <!-- compra -->
 
             <aside class="resumen">
@@ -132,12 +112,12 @@
 
                 <div class="resumen__linea">
                     <span>Subtotal</span>
-                    <strong>73.98</strong>
+                    <strong class="resumen__subtotal">0.00 €</strong>
 
                 </div>
                 <div class="resumen__linea resumen__linea-descuento">
                     <span>Descuento</span>
-                    <strong>-19.99</strong>
+                    <strong class="resumen__descuento">0.00 €</strong>
 
                 </div>
 
@@ -146,9 +126,9 @@
                     <div>
                         <span class="resumen__total">TOTAL A PAGAR</span>
                     </div>
-                    <strong class="resumen__total-precio">69.18</strong>
+                    <strong class="resumen__total-precio">0.00 €</strong>
                 </div>
-                <button class="resumen__pagar">
+                <button class="resumen__pagar" type="button" disabled>
                     PAGAR
                 </button>
 
@@ -168,11 +148,10 @@
                             <button>GOOGLEPAY</button>
 
                         </div>
+
                     </div>
+
                 </div>
-
-
-
             </aside>
 
         </div>
