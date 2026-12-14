@@ -19,3 +19,34 @@ const swiper = new Swiper('.swiper', {
     el: '.swiper-scrollbar',
   },
 });
+
+
+//segundo
+
+const imagenes = document.querySelector('.imagenes');
+
+const siguiente = document.querySelector('.siguiente');
+const anterior = document.querySelector('.anterior');
+
+let posicion = 0;
+
+siguiente.addEventListener('click', function () {
+
+  if (posicion < 1) {
+    posicion++;
+  }
+
+  imagenes.style.transform = `translateX(-${posicion * 200}px)`;
+
+
+});
+
+anterior.addEventListener('click', function () {
+
+  if (posicion > 0) {
+    posicion--;
+  }
+
+  imagenes.style.transform = `translateX(-${posicion * 200}px)`;
+
+});
