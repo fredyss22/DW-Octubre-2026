@@ -278,7 +278,7 @@ main {
     align-items: center;
     padding: 9px 15px;
     text-decoration: none;
-    border: 0.1px solid var(--color-verderesalto);
+    border: .1008px solid var(--color-verderesalto);
     border-radius: 5px;
     color: var(--color-verderesalto);
     font-size: 15px;
@@ -427,6 +427,10 @@ main {
     font-size: 20px;
     color: var(--color-texto);
     text-align: center;
+}
+
+.titulo-ofertas {
+    margin-top: 20px;
 }
 
 .exhibicion-juego__contenido {
@@ -627,6 +631,10 @@ main {
     transform: scale(1.04);
 }
 
+.tarjeta-juego picture {
+    padding: 7px 7px 0;
+}
+
 .tarjeta-juego img {
 
     width: 100%;
@@ -780,8 +788,8 @@ main {
     justify-content: space-between;
     gap: 20px;
     width: 100%;
-    padding: 15px;
-    margin: 30px 0 20px;
+    padding: .9375rem;
+    margin: 1.875rem 0 20px;
     background-color: var(--color-superficie);
     border: 1px solid var(--color-bordes);
     border-radius: 2px;
@@ -795,7 +803,7 @@ main {
 .pagina-categoria .ordenar-tienda {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: .625rem;
     color: var(--color-texto);
 }
 
@@ -824,7 +832,7 @@ main {
 
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: .5rem;
 
 }
 
@@ -834,7 +842,7 @@ main {
     background-color: var(--color-busqueda);
     color: var(--color-texto);
     border: 1px solid var(--color-bordes);
-    border-radius: 2px;
+    border-radius: .125rem;
     cursor: pointer;
 
 }
@@ -855,7 +863,7 @@ main {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
     gap: 20px;
-    margin: 0 auto;
+    margin: 0 auto 1.5625rem;
 
 }
 
@@ -880,15 +888,17 @@ main {
 }
 
 .pagina-categoria .filtros label {
-    display: block;
-    margin: 12px 0;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin: .75rem 0;
     cursor: pointer;
 }
 
 .filtros__botones {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: .625rem;
     margin-top: 20px;
 }
 
@@ -898,7 +908,7 @@ main {
 
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    gap: 1.5625rem;
 
 }
 
@@ -1152,8 +1162,12 @@ main {
 .contenedor-oferta {
     display: flex;
     flex-direction: column;
-    margin: 35px auto;
+    margin: 20px auto;
 
+}
+
+.contenedor-oferta .juegos-destacados {
+    margin-top: 0;
 }
 
 /*primera fila */
@@ -1342,7 +1356,6 @@ main {
 
 .oferta-gratis {
     width: 100%;
-    margin-bottom: 25px;
     padding: 15px;
     background-color: var(--color-superficie);
 }
