@@ -768,6 +768,47 @@ main {
     font-size: 9px;
 }
 
+/*Lightbox*/
+
+.abrir__imagen {
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.efectoGrande {
+    position: fixed;
+    background-color: var(--color-verderesalto);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    inset: 0;
+}
+
+.efectoGrande.estaActivo {
+    display: flex;
+}
+
+.efectoGrande .grande {
+    width: 85%;
+    max-width: 1000px;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.efectoGrande .cerrar {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: transparent;
+    border: none;
+    color: var(--color-texto);
+    font-size: 30px;
+    cursor: pointer;
+}
 
 
 /*Categoría*/
