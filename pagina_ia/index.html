@@ -1,0 +1,318 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AKTION - Tienda de zapatillas, ropa y accesorios deportivos. Rendimiento, estilo y tecnología para atletas y creadores.">
+  <title>AKTION | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Aktion inicio">
+        <img src="images/logo.svg" alt="Aktion" class="brand-logo">
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav-link" href="oferta.html">Ofertas</a></li>
+          <li><a class="nav-link" href="detalle.html">Producto</a></li>
+          <li><a class="nav-link" href="cesta.html">Cesta</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-search" role="search">
+          <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          <input type="text" id="global-search" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+        <a class="header-icon" href="catalogo.html" aria-label="Ver favoritos">
+          <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+        </a>
+        <a class="header-icon" href="cesta.html" aria-label="Ir a la cesta">
+          <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-label="Lanzamiento principal">
+      <img class="hero-bg" src="images/hero.jpg" alt="Zapatilla deportiva en primer plano, colección de alto rendimiento">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-inner">
+          <p class="hero-kicker"><span class="dot" aria-hidden="true"></span> Nueva temporada 2025</p>
+          <h1 class="hero-title">Lanzamiento<span>Colección Performance</span></h1>
+          <p class="hero-text">Zapatillas, ropa y accesorios diseñados para moverte más rápido. Tecnología de amortiguación, tejidos técnicos y un estilo que rinde dentro y fuera de la pista.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="catalogo.html">Comprar ahora</a>
+            <a class="btn btn-ghost-light" href="oferta.html">Ver ofertas</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>Envío gratis</strong> desde 50 €</span>
+            <span><strong>30 días</strong> de devolución</span>
+            <span><strong>Garantía</strong> oficial</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOVEDADES -->
+    <section class="section" aria-labelledby="novedades-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Nuevos lanzamientos</span>
+            <h2 class="section-title" id="novedades-title">Novedades</h2>
+          </div>
+          <a class="section-link" href="catalogo.html">Ver todo el catálogo</a>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-id="1" data-name="Air Zoom Velocity" data-price="149.99" data-category="zapatillas" data-image="images/product-1.jpg">
+            <div class="product-media">
+              <span class="badge product-badge">Nuevo</span>
+              <button class="wish-btn" aria-label="Guardar en favoritos" aria-pressed="false">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+              <a href="detalle.html?product=1">
+                <img src="images/product-1.jpg" alt="Zapatillas Air Zoom Velocity en color rojo" loading="lazy">
+              </a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Zapatillas Running</p>
+              <h3 class="product-name"><a href="detalle.html?product=1">Air Zoom Velocity</a></h3>
+              <p class="product-desc">Amortiguación reactiva y upper transpirable para entrenamientos de alto ritmo.</p>
+              <div class="product-bottom">
+                <span class="product-price">149,99 €</span>
+                <span class="product-meta">5 colores</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="1" data-name="Air Zoom Velocity" data-price="149.99" data-image="images/product-1.jpg" data-category="Zapatillas Running">Añadir a la cesta</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="2" data-name="SuperRep Pro" data-price="129.99" data-category="zapatillas" data-image="images/product-2.jpg">
+            <div class="product-media">
+              <span class="badge product-badge">Nuevo</span>
+              <button class="wish-btn" aria-label="Guardar en favoritos" aria-pressed="false">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+              <a href="detalle.html?product=2">
+                <img src="images/product-2.jpg" alt="Zapatillas SuperRep Pro en color lima" loading="lazy">
+              </a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Zapatillas Training</p>
+              <h3 class="product-name"><a href="detalle.html?product=2">SuperRep Pro</a></h3>
+              <p class="product-desc">Estabilidad lateral y suela flexible para sesiones de HIIT y gimnasio.</p>
+              <div class="product-bottom">
+                <span class="product-price">129,99 €</span>
+                <span class="product-meta">3 colores</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="2" data-name="SuperRep Pro" data-price="129.99" data-image="images/product-2.jpg" data-category="Zapatillas Training">Añadir a la cesta</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="6" data-name="Tech Hoodie Essential" data-price="79.99" data-category="ropa" data-image="images/product-7.jpg">
+            <div class="product-media">
+              <span class="badge product-badge">Top ventas</span>
+              <button class="wish-btn" aria-label="Guardar en favoritos" aria-pressed="false">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+              <a href="detalle.html?product=6">
+                <img src="images/product-7.jpg" alt="Sudadera técnica Aktion en tono neutro" loading="lazy">
+              </a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Ropa Deportiva</p>
+              <h3 class="product-name"><a href="detalle.html?product=6">Tech Hoodie Essential</a></h3>
+              <p class="product-desc">Tejido suave con capucha ergonómica y corte cómodo para el día a día.</p>
+              <div class="product-bottom">
+                <span class="product-price">79,99 €</span>
+                <span class="product-meta">4 tallas</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="6" data-name="Tech Hoodie Essential" data-price="79.99" data-image="images/product-7.jpg" data-category="Ropa Deportiva">Añadir a la cesta</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="4" data-name="Air Force Street" data-price="119.99" data-category="zapatillas" data-image="images/product-5.jpg">
+            <div class="product-media">
+              <span class="badge product-badge">Popular</span>
+              <button class="wish-btn" aria-label="Guardar en favoritos" aria-pressed="false">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+              <a href="detalle.html?product=4">
+                <img src="images/product-5.jpg" alt="Zapatillas Air Force Street blancas" loading="lazy">
+              </a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Zapatillas Lifestyle</p>
+              <h3 class="product-name"><a href="detalle.html?product=4">Air Force Street</a></h3>
+              <p class="product-desc">El clásico urbano con comodidad diaria y un acabado limpio y versátil.</p>
+              <div class="product-bottom">
+                <span class="product-price">119,99 €</span>
+                <span class="product-meta">6 colores</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="4" data-name="Air Force Street" data-price="119.99" data-image="images/product-5.jpg" data-category="Zapatillas Lifestyle">Añadir a la cesta</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLECCIONES DESTACADAS -->
+    <section class="section section-sm" aria-labelledby="colecciones-title" style="padding-top: 8px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Colecciones destacadas</span>
+            <h2 class="section-title" id="colecciones-title">Encuentra tu estilo</h2>
+          </div>
+        </div>
+
+        <div class="categories-grid">
+          <article class="category-card">
+            <img src="images/cat-gaming.jpg" alt="Setup gaming con iluminación, colección Gaming Pro Wear" loading="lazy">
+            <div class="category-content">
+              <span class="category-tag">Línea competitiva</span>
+              <h3>Gaming Pro Wear</h3>
+              <p>Comodidad y enfoque para largas sesiones. Prendas técnicas con estilo competitivo.</p>
+              <a class="btn btn-light btn-sm" href="catalogo.html?category=ropa">Explorar colección</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <img src="images/cat-footwear.jpg" alt="Zapatillas deportivas, colección Esports Footwear" loading="lazy">
+            <div class="category-content">
+              <span class="category-tag">Calzado performance</span>
+              <h3>Esports Footwear</h3>
+              <p>Suela estable, amortiguación y diseño ligero para dominar cada movimiento.</p>
+              <a class="btn btn-light btn-sm" href="catalogo.html?category=zapatillas">Explorar colección</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <img src="images/cat-streetwear.jpg" alt="Modelo con ropa urbana deportiva, colección Streetwear Athletic" loading="lazy">
+            <div class="category-content">
+              <span class="category-tag">Urbano / Training</span>
+              <h3>Streetwear Athletic</h3>
+              <p>Cortes modernos con ADN deportivo para un look urbano que rinde todo el día.</p>
+              <a class="btn btn-light btn-sm" href="oferta.html">Ver ofertas</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits" aria-label="Beneficios de la tienda">
+      <div class="container">
+        <div class="benefits-grid">
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+            </div>
+            <div>
+              <h3>Envío gratis</h3>
+              <p>Entrega gratuita en pedidos superiores a 50 €. Recibe tu pedido rápido y con seguimiento.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <span class="material-symbols-outlined" aria-hidden="true">assignment_return</span>
+            </div>
+            <div>
+              <h3>Devoluciones en 30 días</h3>
+              <p>Si no es lo que esperabas, devuelve tu producto sin complicaciones dentro de los 30 días.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">
+              <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+            </div>
+            <div>
+              <h3>Garantía oficial</h3>
+              <p>Productos originales con garantía del fabricante y calidad asegurada en cada compra.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="Aktion" class="brand-logo">
+          <p>Tienda de artículos deportivos Aktion. Rendimiento, innovación y estilo para llevar tu juego al siguiente nivel.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tienda</h3>
+          <ul class="footer-links">
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="catalogo.html?category=zapatillas">Zapatillas</a></li>
+            <li><a href="catalogo.html?category=ropa">Ropa</a></li>
+            <li><a href="oferta.html">Ofertas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul class="footer-links">
+            <li><a href="cesta.html">Tu cesta</a></li>
+            <li><a href="#">Envíos y entregas</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Recibe lanzamientos exclusivos, ofertas y novedades antes que nadie.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+            <input type="email" id="newsletter-email" placeholder="tu@email.com" autocomplete="email">
+            <button type="submit" class="btn">Suscribirse</button>
+          </form>
+          <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 AKTION. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
+
+
+

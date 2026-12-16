@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed-variant":"#55442d","surface-container-highest":"#e0e2e6","on-primary-container":"#7d8497","error-container":"#ffdad6","primary-fixed-dim":"#c0c6db","tertiary-fixed":"#f9debf","primary-container":"#141b2b","on-tertiary-fixed":"#261906","primary":"#000000","on-background":"#191c1f","background":"#f7f9fd","surface-container-lowest":"#ffffff","on-error-container":"#93000a","primary-fixed":"#dce2f7","surface-container-high":"#e6e8ec","surface-tint":"#575e70","surface":"#f7f9fd","on-primary-fixed-variant":"#404758","tertiary-fixed-dim":"#dcc2a4","on-primary":"#ffffff","surface-dim":"#d8dade","on-error":"#ffffff","on-secondary":"#ffffff","error":"#ba1a1a","outline-variant":"#c6c6cd","secondary-fixed":"#dce3f0","surface-variant":"#e0e2e6","secondary-container":"#dce3f0","on-secondary-fixed":"#151c25","tertiary-container":"#261906","inverse-on-surface":"#eff1f5","on-tertiary":"#ffffff","on-surface":"#191c1f","surface-container":"#eceef2","inverse-surface":"#2d3134","inverse-primary":"#c0c6db","outline":"#76777d","on-secondary-fixed-variant":"#404752","surface-container-low":"#f2f4f8","on-tertiary-container":"#968065","on-primary-fixed":"#141b2b","on-surface-variant":"#45464c","secondary":"#585f6a","secondary-fixed-dim":"#c0c7d3","tertiary":"#000000","surface-bright":"#f7f9fd","on-secondary-container":"#5e6570"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-sm":"1rem","space-lg":"1.5rem","margin":"2rem","space-md":"1rem","gutter":"1.5rem","gutter-sm":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem"},fontFamily:{"headline-xl-mobile":["Space Grotesk"],"label-md":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Space Grotesk"],"headline-lg":["Space Grotesk"],"label-sm":["JetBrains Mono"],"headline-xl":["Space Grotesk"],"headline-md":["Space Grotesk"]},fontSize:{"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-primary text-on-primary shadow-md">
+<div class="h-16 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-lg">
+<a class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold tracking-tight text-on-primary uppercase" data-path="inicio" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M21.707 5.293a1 1 0 0 0-1.414 0L9 16.586l-4.293-4.293a1 1 0 0 0-1.414 1.414l5 5a1 1 0 0 0 1.414 0l12-12a1 1 0 0 0 0-1.414z"></path></svg>
+<span>NIKE PRO // LAB</span>
+</a>
+<nav class="hidden xl:flex items-center gap-1 font-label-md text-label-md uppercase tracking-wider">
+<a class="px-space-sm py-space-xs text-outline-variant hover:text-on-primary transition-colors" data-path="inicio" href="#">Inicio</a>
+<a class="px-space-sm py-space-xs text-on-primary font-bold border-b-2 border-on-primary" data-path="catalogo" href="#">Catálogo</a>
+<a class="px-space-sm py-space-xs text-outline-variant hover:text-on-primary transition-colors" data-path="hombre" href="#">Hombre</a>
+<a class="px-space-sm py-space-xs text-outline-variant hover:text-on-primary transition-colors" data-path="mujer" href="#">Mujer</a>
+<a class="px-space-sm py-space-xs text-outline-variant hover:text-on-primary transition-colors" data-path="ofertas" href="#">Ofertas</a>
+<a class="px-space-sm py-space-xs text-outline-variant hover:text-on-primary transition-colors" data-path="gaming" href="#">Gaming</a>
+</nav>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="hidden md:flex items-center bg-surface-container-highest/20 px-space-sm py-space-xs w-56 lg:w-64 border border-outline/30 rounded">
+<span class="material-symbols-outlined text-outline-variant text-[18px] mr-space-xs">search</span>
+<span class="font-label-sm text-label-sm text-outline-variant uppercase tracking-wider select-none">BUSCAR PRODUCTOS...</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<a class="hidden sm:inline-flex items-center px-space-sm py-space-xs text-outline-variant font-label-sm text-label-sm uppercase hover:text-on-primary transition-colors" data-path="cuenta" href="#">[Cuenta]</a>
+<a class="w-8 h-8 flex items-center justify-center text-on-primary hover:text-outline-variant transition-colors" data-path="favoritos" href="#" title="Favoritos"><span class="material-symbols-outlined text-[20px]">favorite</span></a>
+<a class="inline-flex items-center gap-space-xs px-space-sm py-space-xs text-on-primary font-label-sm text-label-sm uppercase hover:text-outline-variant transition-colors" data-path="cesta" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span>[Cesta (0)]</span></a>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest/20 flex items-center justify-center ml-space-xs text-on-primary"><span class="material-symbols-outlined text-[18px]">person</span></div>
+</div>
+</div>
+</div>
+</header><main class="w-full pt-16 flex-1 bg-surface"><div class="flex flex-col w-full">
+<!-- Status & Context Header Sub-bar -->
+<section class="w-full bg-surface-container-low py-space-sm px-margin">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+<span class="text-on-surface font-bold">[VISTA_ACTUAL: CATÁLOGO]</span>
+<span>/</span>
+<span>MODO_ESQUEMÁTICO_ESTRUCTURAL</span>
+<span>/</span>
+<span class="inline-block w-2 h-2 rounded-full bg-outline"></span>
+<span>GRID_12_COL_DESKTOP</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant">
+<span>ESCALA: 100%</span>
+<span>ANOTACIONES: [ON]</span>
+<span>REVISIÓN: v1.0.4</span>
+</div>
+</div>
+</section>
+<!-- 1. Top Control Bar: Search, Counter & Sort -->
+<section class="w-full bg-surface-container-lowest shadow-sm py-space-md px-margin">
+<div class="max-w-[1440px] mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Functional Search Box Container -->
+<div class="flex-1 max-w-xl">
+<div class="relative flex items-center bg-surface-container-low px-space-md py-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-space-sm">search</span>
+<input class="w-full bg-transparent font-label-md text-label-md text-on-surface placeholder:text-outline uppercase tracking-wider focus:outline-none" id="catalog-search" placeholder="[BUSCAR: ZAPATILLAS, ROPA, PERIFÉRICOS, PRO_SKU...]" type="text"/>
+<button class="font-label-sm text-label-sm bg-surface-container-high px-space-xs py-0.5 text-on-surface-variant hover:text-on-surface uppercase" type="button">
+            [ESC]
+          </button>
+</div>
+</div>
+<!-- Results Count & Active Refinement Metadata -->
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface font-bold">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">inventory_2</span>
+<span>[MOSTRANDO 124 PRODUCTOS]</span>
+</div>
+<span class="hidden sm:inline text-outline-variant">|</span>
+<div class="hidden sm:flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span>PÁGINA 1 DE 11</span>
+</div>
+</div>
+<!-- Sort Selection Module -->
+<div class="flex items-center gap-space-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider whitespace-nowrap" for="sort-select">
+          [ORDENAR_POR:]
+        </label>
+<div class="relative">
+<select class="bg-surface-container-low text-on-surface font-label-md text-label-md py-space-xs pl-space-sm pr-space-lg uppercase tracking-wider cursor-pointer appearance-none focus:outline-none focus:bg-surface-container-high" id="sort-select">
+<option value="relevance">[RELEVANCIA / DESTACADOS]</option>
+<option value="price_asc">[PRECIO: MENOR A MAYOR]</option>
+<option value="price_desc">[PRECIO: MAYOR A MENOR]</option>
+<option value="newest">[NOVEDADES TÉCNICAS]</option>
+<option value="performance">[POPULARIDAD EN COMPETICIÓN]</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-1 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">
+            expand_more
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Active Facets Ribbon -->
+<section class="w-full bg-surface-container px-margin py-space-xs">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mr-space-xs">[FILTROS_ACTIVOS]:</span>
+<div class="inline-flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-0.5 text-on-surface font-label-sm text-label-sm">
+<span>CAT: ZAPATILLAS GAMING</span>
+<button class="hover:text-primary font-bold" type="button">[x]</button>
+</div>
+<div class="inline-flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-0.5 text-on-surface font-label-sm text-label-sm">
+<span>PRECIO: $20 - $250</span>
+<button class="hover:text-primary font-bold" type="button">[x]</button>
+</div>
+<div class="inline-flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-0.5 text-on-surface font-label-sm text-label-sm">
+<span>TALLA: 42</span>
+<button class="hover:text-primary font-bold" type="button">[x]</button>
+</div>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface uppercase underline ml-space-xs" type="button">
+        [LIMPIAR_TODOS]
+      </button>
+</div>
+</section>
+<!-- Main 2-Column Structural Grid -->
+<div class="max-w-[1440px] w-full mx-auto px-margin py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- ========================================== -->
+<!-- LEFT COLUMN: Filters Sidebar (3 Columns)   -->
+<!-- ========================================== -->
+<aside class="lg:col-span-3 flex flex-col gap-space-lg">
+<!-- Filter Header Section -->
+<div class="bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm bg-surface-container-low px-space-sm py-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px] text-on-surface">tune</span>
+<span class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-surface">[FILTRAR_CATÁLOGO]</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PARÁMETROS: 04</span>
+</div>
+<!-- Section 1: Categories (Accordion with Structural Checkboxes) -->
+<div class="space-y-space-sm mb-space-lg">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold uppercase tracking-wider pb-space-xs bg-surface-container-low px-space-sm py-space-xs">
+<span>[01 // CATEGORÍA]</span>
+<span class="material-symbols-outlined text-[18px]">expand_less</span>
+</div>
+<div class="space-y-space-sm pt-space-xs px-space-xs">
+<!-- Checkbox Item 1 -->
+<label class="flex items-center justify-between cursor-pointer group">
+<div class="flex items-center gap-space-sm">
+<div class="w-4 h-4 bg-surface-container-lowest flex items-center justify-center bg-surface-container-high">
+<div class="w-2 h-2 bg-primary"></div>
+</div>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary">Zapatillas Gaming</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[54]</span>
+</label>
+<!-- Checkbox Item 2 -->
+<label class="flex items-center justify-between cursor-pointer group">
+<div class="flex items-center gap-space-sm">
+<div class="w-4 h-4 bg-surface-container-lowest flex items-center justify-center bg-surface-container-low">
+<!-- Unchecked -->
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface">Sudaderas Esports</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[32]</span>
+</label>
+<!-- Checkbox Item 3 -->
+<label class="flex items-center justify-between cursor-pointer group">
+<div class="flex items-center gap-space-sm">
+<div class="w-4 h-4 bg-surface-container-lowest flex items-center justify-center bg-surface-container-low">
+<!-- Unchecked -->
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface">Camisetas Técnicas</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[26]</span>
+</label>
+<!-- Checkbox Item 4 -->
+<label class="flex items-center justify-between cursor-pointer group">
+<div class="flex items-center gap-space-sm">
+<div class="w-4 h-4 bg-surface-container-lowest flex items-center justify-center bg-surface-container-low">
+<!-- Unchecked -->
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface">Accesorios / Guantes</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[12]</span>
+</label>
+</div>
+</div>
+<!-- Section 2: Size Grid (Apparel & Footwear Wireframe Buttons) -->
+<div class="space-y-space-sm mb-space-lg">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold uppercase tracking-wider pb-space-xs bg-surface-container-low px-space-sm py-space-xs">
+<span>[02 // TALLAS_SISTEMA]</span>
+<span class="material-symbols-outlined text-[18px]">expand_less</span>
+</div>
+<!-- Apparel Sub-sizes -->
+<div class="text-on-surface-variant font-label-sm text-label-sm uppercase mt-space-xs px-space-xs">TALLA ROPA (TEXTIL):</div>
+<div class="grid grid-cols-6 gap-space-xs px-space-xs">
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center uppercase" type="button">XS</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center uppercase" type="button">S</button>
+<button class="h-8 bg-surface-container-high font-label-sm text-label-sm text-on-surface font-bold text-center uppercase" type="button">M</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center uppercase" type="button">L</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center uppercase" type="button">XL</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center uppercase" type="button">XXL</button>
+</div>
+<!-- Footwear Sub-sizes (EU Scale) -->
+<div class="text-on-surface-variant font-label-sm text-label-sm uppercase mt-space-sm px-space-xs">CALZADO EU:</div>
+<div class="grid grid-cols-4 gap-space-xs px-space-xs">
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center" type="button">39</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center" type="button">40</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center" type="button">41</button>
+<button class="h-8 bg-primary text-on-primary font-label-sm text-label-sm font-bold text-center" type="button">42</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center" type="button">43</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center" type="button">44</button>
+<button class="h-8 bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high text-center" type="button">45</button>
+<button class="h-8 bg-surface-container-highest font-label-sm text-label-sm text-outline text-center line-through" type="button">46</button>
+</div>
+</div>
+<!-- Section 3: Color Palette (Grayscale Wireframe Swatches) -->
+<div class="space-y-space-sm mb-space-lg">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold uppercase tracking-wider pb-space-xs bg-surface-container-low px-space-sm py-space-xs">
+<span>[03 // MUESTRAS_COLOR]</span>
+<span class="material-symbols-outlined text-[18px]">expand_less</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs px-space-xs">
+<!-- Swatch: Negro -->
+<label class="flex items-center gap-space-sm cursor-pointer p-space-xs bg-surface-container-low hover:bg-surface-container-high">
+<span class="w-5 h-5 rounded-full bg-primary flex-shrink-0"></span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">[NEGRO]</span>
+</label>
+<!-- Swatch: Blanco -->
+<label class="flex items-center gap-space-sm cursor-pointer p-space-xs bg-surface-container-low hover:bg-surface-container-high">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest flex-shrink-0 shadow-inner"></span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">[BLANCO]</span>
+</label>
+<!-- Swatch: Gris Técnico -->
+<label class="flex items-center gap-space-sm cursor-pointer p-space-xs bg-surface-container-low hover:bg-surface-container-high">
+<span class="w-5 h-5 rounded-full bg-surface-container-highest flex-shrink-0"></span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">[GRIS]</span>
+</label>
+<!-- Swatch: Carbón Grafito -->
+<label class="flex items-center gap-space-sm cursor-pointer p-space-xs bg-surface-container-low hover:bg-surface-container-high">
+<span class="w-5 h-5 rounded-full bg-secondary flex-shrink-0"></span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase">[CARBÓN]</span>
+</label>
+</div>
+</div>
+<!-- Section 4: Price Range Slider & Min/Max Inputs -->
+<div class="space-y-space-sm mb-space-lg">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold uppercase tracking-wider pb-space-xs bg-surface-container-low px-space-sm py-space-xs">
+<span>[04 // RANGO_PRECIO]</span>
+<span class="material-symbols-outlined text-[18px]">expand_less</span>
+</div>
+<!-- Graphic schematic range slider bar -->
+<div class="pt-space-sm px-space-xs">
+<div class="relative w-full h-2 bg-surface-container-highest mb-space-md">
+<div class="absolute left-1/6 right-1/4 h-2 bg-primary"></div>
+<div class="absolute left-1/6 top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 bg-surface-container-lowest shadow-sm"></div>
+<div class="absolute right-1/4 top-1/2 -translate-y-1/2 translate-x-1/2 w-4 h-4 bg-surface-container-lowest shadow-sm"></div>
+</div>
+<!-- Input values -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase mb-1">MÍN ($)</span>
+<div class="bg-surface-container-low px-space-sm py-space-xs font-label-md text-label-md text-on-surface">
+                    $ 20.00
+                  </div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase mb-1">MÁX ($)</span>
+<div class="bg-surface-container-low px-space-sm py-space-xs font-label-md text-label-md text-on-surface text-right">
+                    $ 250.00
+                  </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 5: Filter Action Triggers -->
+<div class="pt-space-md space-y-space-xs">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider py-space-sm text-center hover:bg-surface-container-highest hover:text-on-surface transition-colors" type="button">
+              [APLICAR FILTROS (124)]
+            </button>
+<button class="w-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider py-space-xs text-center hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button">
+              [LIMPIAR PARÁMETROS]
+            </button>
+</div>
+</div>
+<!-- Sidebar Spec Note Wireframe Callout -->
+<div class="bg-surface-container p-space-md shadow-sm">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm font-bold text-on-surface uppercase mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span>SPEC_NOTE // FILTERS</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Lógica de filtrado multi-faceta sincronizada con URL query string. Los conteos numéricos reflejan inventario disponible en tiempo real en almacén central.
+          </p>
+</div>
+</aside>
+<!-- ========================================== -->
+<!-- RIGHT COLUMN: Product Catalog Grid (9 Cols) -->
+<!-- ========================================== -->
+<main class="lg:col-span-9 flex flex-col gap-space-lg">
+<!-- Grid Header: Quick View Options & Display Metric -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm bg-surface-container-lowest p-space-sm shadow-sm">
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>DISPOSICIÓN:</span>
+<button class="bg-surface-container-highest text-on-surface px-space-xs py-0.5 font-bold" type="button">[GRID 3x3]</button>
+<button class="bg-surface-container-low text-on-surface-variant px-space-xs py-0.5 hover:bg-surface-container-high" type="button">[COMPACTO]</button>
+<button class="bg-surface-container-low text-on-surface-variant px-space-xs py-0.5 hover:bg-surface-container-high" type="button">[LISTA DETALLADA]</button>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>TIEMPO_RESPUESTA_API: 42ms</span>
+</div>
+</div>
+<!-- 3x3 / 3x4 Wireframe Product Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Product Card 01 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<!-- Image Placeholder Box with Diagonal Cross Wireframe -->
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="GAMING PERFORMANCE PRO SHOE" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/>
+<div class="absolute top-2 left-2 z-10 bg-primary text-on-primary font-label-sm text-label-sm px-space-xs py-0.5 uppercase">
+[NUEVO]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<!-- Product Metadata -->
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 884-GP-01]</span>
+<span>CALZADO TÉCNICO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  GAMING PERFORMANCE PRO SHOE
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">CALZADO COMPETICIÓN</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SUELA ANTI-DESLIZANTE</span>
+</div>
+</div>
+</div>
+<!-- Price & Quick Action -->
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 149.95</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 02 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="PRO HOODIE AERO-VENT V2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1WA0Ws8CCWjsnx0QTq-jy1r-Ye_snJDULmCBPwFis4mFbpbfJWEaTT0JYAxJKzbY1nWJa3c51x-L-vUB5vA-Bdq1_h-bKqGbt4OUyeDoOZukk1S3JYeF3iwu9TsDXe42nbKfYt2dfYAwyd0pfJp54euhBK53ZRGcU0vB6iHri2oexbZhZZ1GALUdcq3vhJvdTniwkeSP2F3fD8sNFHxjmekY_YqnEq8x296GHPxF-fc4w"/>
+<div class="absolute top-2 left-2 z-10 bg-surface-container-highest text-on-surface font-label-sm text-label-sm px-space-xs py-0.5 uppercase font-bold">
+[EXCLUSIVO]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 320-HD-09]</span>
+<span>SUDADERAS ESPORTS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  PRO HOODIE AERO-VENT V2
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">TEXTIL TÉRMICO</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TRANSPIRACIÓN ALTA</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 89.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 03 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="TOURNAMENT DRY-FIT JERSEY" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-FJBqmvNs6BemnCKI7M2yi5SgVIqUpZlOvpDzkIl6LAMr0k8NYi1qU5QE_OAfQGM1rxXsC3mPKgtpAKDRrAgFfaD0FrjJhh_NsP41bLpYj0kSQIx_kMZ_-gn6Ru4RVH9k29d6gmzYw0UmCUMEtUeRiu7H2VsUIaUp9ntSVaOfoljAb06Ti_q4aIA6BYQMFtbluvuydWcAy_P4S3fEG36yzfDnlK_sRvKEseWJk_N-"/>
+<div class="absolute top-2 left-2 z-10 bg-surface-container-high text-on-surface font-label-sm text-label-sm px-space-xs py-0.5 uppercase font-bold">
+[TOP_VENTAS]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 119-TS-44]</span>
+<span>CAMISETAS TÉCNICAS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  TOURNAMENT DRY-FIT JERSEY
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">TEJIDO ELÁSTICO</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">COMPRESIÓN SUAVE</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 45.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 04 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="TACTICAL APEX SNEAKER" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1Xp2aP-s5a8ExXhF-zfx-flIDO_CD6JMKjPDjN_SgUdgDWDzBPR-AjJtJ9vAgjWbAk7DUx4lM27WyzjgWEQBHu7u6sysyQHvJvsI7T1_zW6eN_X3hGJdA54gaYRTBpFi7tnO2QTY8qxEK5giF6KV3cxxCc8x2Q8skzwL_GtvSvZHLgOYIIr6A9mN6ZIMReubsY4h7zErcUbS0B-_fXRPpAxCHvUHHjFJ0vY6maUmdFlGg"/>
+<div class="absolute top-2 left-2 z-10 bg-primary text-on-primary font-label-sm text-label-sm px-space-xs py-0.5 uppercase">
+[NUEVO]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 672-SH-88]</span>
+<span>CALZADO TÉCNICO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  TACTICAL APEX SNEAKER
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">ESPUMA DUAL</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">LIGEREZA EXTREMA</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 165.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 05 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="PRO COMPRESSION GRIP GLOVES" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1XZlDNJeRhxw52LyUTXQLnEDhqD08col38icfN06cVXilqa498EakIuV_0Cjma9ZHlzHFWJjCd_tTuSq4pRMeBAT3eavmGtlSla7Rf4amtWbgNGNZuEck91jc04oHga6CLHyO7FvnuQXU5iFS8JrHN4QETT4SHgRqOZM8_v0d_ZnpEoIZczJGDwyWRu38oUO00QnVVPMCBa2JwRjZ39KHIxrAJrG5jaoCJZcwa2DCUW_w"/>
+<div class="absolute top-2 left-2 z-10 bg-surface-container-high text-on-surface font-label-sm text-label-sm px-space-xs py-0.5 uppercase font-bold">
+[DESTACADO]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 404-GL-12]</span>
+<span>ACCESORIOS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  PRO COMPRESSION GRIP GLOVES
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">MICROFIBRA</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SOPORTE TÚNEL CARPIANO</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 28.50</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 06 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="ESPORTS JOGGER MODULAR" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4Qqjeiay1jeAQXrieYWOHZ2tSed4W-OBW8QKk9wtukG0ufqPPLltWNg13D0cJT2-0oGN5p4tIvFVufQv8paJLLqBe-N9H6clbvgSUW2br1nKUkSFUarwi9fVLevDZEQYTWEiPOjdChn7gMxHj1v75iuuK1hEc8CIJgrlvrTKapTMTmQqbpAgCaDl4tYfVFJCCBQ7NRXLHYjkYHvpzaCfswWv_mdZ6fiCYPBgbz7l2"/>
+<div class="absolute top-2 left-2 z-10 bg-surface-container-highest text-on-surface font-label-sm text-label-sm px-space-xs py-0.5 uppercase font-bold">
+[EDICIÓN PRO]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 551-PT-21]</span>
+<span>PANTALONES TÉCNICOS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  ESPORTS JOGGER MODULAR
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">BOLSILLOS CON CREMALLERA</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">CORTE SLIM</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 75.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 07 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="HYPER-FLEX STEALTH SLIPPER" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/>
+<div class="absolute top-2 left-2 z-10 bg-primary text-on-primary font-label-sm text-label-sm px-space-xs py-0.5 uppercase">
+[NUEVO]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 993-SH-05]</span>
+<span>CALZADO TÉCNICO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  HYPER-FLEX STEALTH SLIPPER
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">INTERIOR MEMORY-FOAM</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">USO EN CABINA</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 62.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 08 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="AIM SLEEVE LOW-FRICTION" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1WA0Ws8CCWjsnx0QTq-jy1r-Ye_snJDULmCBPwFis4mFbpbfJWEaTT0JYAxJKzbY1nWJa3c51x-L-vUB5vA-Bdq1_h-bKqGbt4OUyeDoOZukk1S3JYeF3iwu9TsDXe42nbKfYt2dfYAwyd0pfJp54euhBK53ZRGcU0vB6iHri2oexbZhZZ1GALUdcq3vhJvdTniwkeSP2F3fD8sNFHxjmekY_YqnEq8x296GHPxF-fc4w"/>
+<div class="absolute top-2 left-2 z-10 bg-surface-container-high text-on-surface font-label-sm text-label-sm px-space-xs py-0.5 uppercase font-bold">
+[SERIE LIMITADA]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 701-SL-77]</span>
+<span>ACCESORIOS</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  AIM SLEEVE LOW-FRICTION
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">MANGA DESLIZANTE</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TEFLÓN SINTÉTICO</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 22.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+<!-- Product Card 09 -->
+<div class="bg-surface-container-lowest p-space-sm shadow-sm flex flex-col justify-between group">
+<div>
+<div class="relative w-full aspect-[4/3] bg-surface-container-low overflow-hidden mb-space-sm">
+<img alt="CHAMPIONSHIP STADIUM PARKA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-FJBqmvNs6BemnCKI7M2yi5SgVIqUpZlOvpDzkIl6LAMr0k8NYi1qU5QE_OAfQGM1rxXsC3mPKgtpAKDRrAgFfaD0FrjJhh_NsP41bLpYj0kSQIx_kMZ_-gn6Ru4RVH9k29d6gmzYw0UmCUMEtUeRiu7H2VsUIaUp9ntSVaOfoljAb06Ti_q4aIA6BYQMFtbluvuydWcAy_P4S3fEG36yzfDnlK_sRvKEseWJk_N-"/>
+<div class="absolute top-2 left-2 z-10 bg-surface-container-highest text-on-surface font-label-sm text-label-sm px-space-xs py-0.5 uppercase font-bold">
+[TOP_RATED]
+</div>
+<div class="absolute top-2 right-2 z-10 w-7 h-7 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>[SKU: 218-JK-03]</span>
+<span>CHAQUETA COMPETICIÓN</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface uppercase truncate">
+                  CHAMPIONSHIP STADIUM PARKA
+                </h3>
+<div class="flex items-center gap-space-xs pt-1">
+<span class="font-label-sm text-label-sm bg-surface-container-low px-1.5 py-0.5 text-on-surface">IMPERMEABLE TEC-3</span>
+<span class="font-label-sm text-label-sm text-outline-variant">·</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">CUELLO ERGONÓMICO</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md mt-space-sm bg-surface-container-low -mx-space-sm -mb-space-sm p-space-sm flex items-center justify-between">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant uppercase">PRECIO_ESTÁNDAR</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$ 195.00</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-space-sm py-space-xs uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>[AÑADIR]</span>
+</button>
+</div>
+</div>
+</div>
+<!-- ========================================== -->
+<!-- 3. BOTTOM PAGINATION & METRICS             -->
+<!-- ========================================== -->
+<div class="bg-surface-container-lowest p-space-md shadow-sm mt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md">
+<!-- Direct Page Counter & Jump Indicator -->
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>MOSTRANDO 1–9 DE 124 REGISTROS</span>
+<span class="text-outline-variant">|</span>
+<span>ITEMS POR PÁGINA: 9</span>
+</div>
+<!-- Schematic Pagination Buttons -->
+<nav aria-label="Navegación de páginas esquemática" class="flex flex-wrap items-center gap-space-xs">
+<!-- [Anterior] -->
+<button class="px-space-sm py-space-xs bg-surface-container-low text-outline font-label-sm text-label-sm uppercase tracking-wider cursor-not-allowed flex items-center gap-1" disabled="" type="button">
+<span class="material-symbols-outlined text-[14px]">arrow_back</span>
+<span>[ANTERIOR]</span>
+</button>
+<!-- Page [1] - Active State -->
+<button class="w-8 h-8 bg-primary text-on-primary font-label-md text-label-md font-bold flex items-center justify-center uppercase" type="button">
+              1
+            </button>
+<!-- Page [2] -->
+<button class="w-8 h-8 bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container-high flex items-center justify-center uppercase" type="button">
+              2
+            </button>
+<!-- Page [3] -->
+<button class="w-8 h-8 bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container-high flex items-center justify-center uppercase" type="button">
+              3
+            </button>
+<!-- Ellipsis [...] -->
+<span class="w-8 h-8 flex items-center justify-center font-label-md text-label-md text-on-surface-variant select-none">
+              ...
+            </span>
+<!-- Page [10] -->
+<button class="w-8 h-8 bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container-high flex items-center justify-center uppercase" type="button">
+              10
+            </button>
+<!-- Page [11] -->
+<button class="w-8 h-8 bg-surface-container-low text-on-surface font-label-md text-label-md hover:bg-surface-container-high flex items-center justify-center uppercase" type="button">
+              11
+            </button>
+<!-- [Siguiente] -->
+<button class="px-space-sm py-space-xs bg-surface-container-low text-on-surface font-label-sm text-label-sm uppercase tracking-wider hover:bg-surface-container-high transition-colors flex items-center gap-1" type="button">
+<span>[SIGUIENTE]</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</nav>
+<!-- Quick Jump Selector -->
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>IR A PÁG:</span>
+<div class="bg-surface-container-low px-space-xs py-1 text-on-surface font-label-sm text-label-sm w-12 text-center">
+              [ 1 ]
+            </div>
+<button class="bg-surface-container-high px-space-xs py-1 text-on-surface uppercase font-bold hover:bg-surface-container-highest" type="button">
+              GO
+            </button>
+</div>
+</div>
+</main>
+</div>
+</div>
+<!-- Bottom Blueprint System Status Strip -->
+<section class="w-full bg-surface-container-low py-space-xs px-margin">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row items-center justify-between font-label-sm text-label-sm text-outline gap-space-xs">
+<div>[ESTRUCTURA_VALIDADA: GRID_RESPONSIVE_DESKTOP_12_COL · WIREFRAME_LOW_FIDELITY]</div>
+<div class="flex items-center gap-space-md">
+<span>ESTADO: ESPECIFICACIÓN_APROBADA</span>
+<span>MODO_ACCESIBILIDAD: WCAG_AAA_COMPLIANT</span>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Micro-interaction for Wireframe Interactive Feedback
+  document.querySelectorAll('button').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      // Visual feedback in low-fidelity wireframe style
+      const originalText = btn.innerHTML;
+      if (!btn.disabled && !btn.classList.contains('cursor-not-allowed')) {
+        btn.classList.add('opacity-75');
+        setTimeout(() => {
+          btn.classList.remove('opacity-75');
+        }, 150);
+      }
+    });
+  });
+
+  // Search input keyboard indicator mock
+  const searchInput = document.getElementById('catalog-search');
+  if (searchInput) {
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        searchInput.value = '';
+        searchInput.blur();
+      }
+    });
+  }
+</script></main><footer class="w-full bg-primary text-on-primary shadow-lg">
+<div class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl">
+<div>
+<div class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-primary mb-space-md">[01 // PRODUCTOS]</div>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-outline-variant">
+<li class="hover:text-on-primary transition-colors cursor-pointer">Zapatillas</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Ropa</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Accesorios</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Novedades</li>
+</ul>
+</div>
+<div>
+<div class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-primary mb-space-md">[02 // AYUDA]</div>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-outline-variant">
+<li class="hover:text-on-primary transition-colors cursor-pointer">Estado de pedido</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Envíos y entregas</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Devoluciones</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Contacto</li>
+</ul>
+</div>
+<div>
+<div class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-primary mb-space-md">[03 // EMPRESA]</div>
+<ul class="space-y-space-sm font-body-sm text-body-sm text-outline-variant">
+<li class="hover:text-on-primary transition-colors cursor-pointer">Sobre nosotros</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Noticias</li>
+<li class="hover:text-on-primary transition-colors cursor-pointer">Sostenibilidad</li>
+</ul>
+</div>
+<div>
+<div class="font-label-md text-label-md font-bold uppercase tracking-wider text-on-primary mb-space-md">[04 // NEWSLETTER]</div>
+<p class="font-body-sm text-body-sm text-outline-variant mb-space-sm">Recibe actualizaciones técnicas y lanzamientos exclusivos.</p>
+<div class="flex flex-col gap-space-xs">
+<input class="bg-surface-container-highest/10 border border-outline/30 px-space-sm py-space-xs font-label-sm text-label-sm text-on-primary placeholder:text-outline focus:outline-none" placeholder="Introduce tu correo electrónico" type="email"/>
+<button class="w-full bg-surface-container-lowest text-primary font-label-md text-label-md font-bold uppercase tracking-wider py-space-sm px-space-lg hover:bg-surface-container-high transition-colors" type="button">SUSCRIBIRSE</button>
+</div>
+</div>
+</div>
+<div class="pt-space-lg border-t border-outline/20 flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-outline-variant">
+<div class="tracking-wider">© 2025 NIKE PRO // LAB · TODOS LOS DERECHOS RESERVADOS</div>
+<div class="flex flex-wrap items-center gap-space-md">
+<span class="hover:text-on-primary cursor-pointer">[TÉRMINOS]</span>
+<span class="hover:text-on-primary cursor-pointer">[PRIVACIDAD]</span>
+<span class="hover:text-on-primary cursor-pointer">[GUÍA_TALLAS]</span>
+<span class="hover:text-on-primary cursor-pointer">[COOKIES]</span>
+</div>
+</div>
+</div>
+</footer></body></html>

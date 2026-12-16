@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed-variant":"#55442d","surface-container-highest":"#e0e2e6","on-primary-container":"#7d8497","error-container":"#ffdad6","primary-fixed-dim":"#c0c6db","tertiary-fixed":"#f9debf","primary-container":"#141b2b","on-tertiary-fixed":"#261906","primary":"#000000","on-background":"#191c1f","background":"#f7f9fd","surface-container-lowest":"#ffffff","on-error-container":"#93000a","primary-fixed":"#dce2f7","surface-container-high":"#e6e8ec","surface-tint":"#575e70","surface":"#f7f9fd","on-primary-fixed-variant":"#404758","tertiary-fixed-dim":"#dcc2a4","on-primary":"#ffffff","surface-dim":"#d8dade","on-error":"#ffffff","on-secondary":"#ffffff","error":"#ba1a1a","outline-variant":"#c6c6cd","secondary-fixed":"#dce3f0","surface-variant":"#e0e2e6","secondary-container":"#dce3f0","on-secondary-fixed":"#151c25","tertiary-container":"#261906","inverse-on-surface":"#eff1f5","on-tertiary":"#ffffff","on-surface":"#191c1f","surface-container":"#eceef2","inverse-surface":"#2d3134","inverse-primary":"#c0c6db","outline":"#76777d","on-secondary-fixed-variant":"#404752","surface-container-low":"#f2f4f8","on-tertiary-container":"#968065","on-primary-fixed":"#141b2b","on-surface-variant":"#45464c","secondary":"#585f6a","secondary-fixed-dim":"#c0c7d3","tertiary":"#000000","surface-bright":"#f7f9fd","on-secondary-container":"#5e6570"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-sm":"1rem","space-lg":"1.5rem","margin":"2rem","space-md":"1rem","gutter":"1.5rem","gutter-sm":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem"},fontFamily:{"headline-xl-mobile":["Space Grotesk"],"label-md":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Space Grotesk"],"headline-lg":["Space Grotesk"],"label-sm":["JetBrains Mono"],"headline-xl":["Space Grotesk"],"headline-md":["Space Grotesk"]},fontSize:{"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-black text-white shadow-md"><div class="h-16 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="inline-flex items-center justify-center px-space-sm py-space-xs bg-white text-black font-label-md text-label-md tracking-wider uppercase font-bold" data-path="inicio" href="#">NIKE PRO // LAB</a><nav class="hidden xl:flex items-center gap-space-xs"><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="inicio" href="#">Inicio</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="catalogo" href="#">Catálogo</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="hombre" href="#">Hombre</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="mujer" href="#">Mujer</a><a aria-current="page" class="px-space-sm py-space-xs bg-neutral-800 text-white font-label-md text-label-md uppercase tracking-wider transition-colors font-bold" data-path="ofertas" href="#">Ofertas</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="gaming" href="#">Gaming</a></nav></div></div></header><main class="w-full pt-16 flex-1 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Utility Bar / Wireframe Context Breadcrumbs -->
+<div class="w-full bg-surface-container-low py-space-sm px-margin">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs uppercase tracking-wider">
+<span>[INICIO]</span>
+<span>/</span>
+<span>[LIQUIDACIÓN]</span>
+<span>/</span>
+<span class="text-on-surface font-bold">[TEMPORADA_OFERTAS_Q1]</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="bg-surface-container-highest px-space-xs py-0.5 text-on-surface font-label-sm">[STATUS: ACTIVE_CAMPAIGN]</span>
+<span>SPEC_REV: 2.4.0</span>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] w-full mx-auto px-margin py-space-lg flex flex-col gap-space-xl">
+<!-- 1. Banner de Cabecera de Ofertas -->
+<section class="w-full bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="max-w-2xl flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="w-2 h-2 bg-primary"></span>
+<span>[CAMPAÑA_GLOBAL // ID: 084-SALE]</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight">
+            [OFERTAS DE TEMPORADA — HASTA 50% DTO.]
+          </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Validación de liquidación de inventario deportivo y periféricos gaming de alto rendimiento. Precios ajustados en base de datos central.
+          </p>
+</div>
+<!-- Wireframe Technical Metrics Box -->
+<div class="bg-surface-container-low p-space-sm flex gap-space-lg shrink-0">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">[TOTAL SKUS]</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">148</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">[DTO. MÁXIMO]</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">-55%</span>
+</div>
+</div>
+</div>
+<!-- Quick Category Selectors -->
+<div class="pt-space-sm flex flex-wrap items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase mr-space-xs">[VISTA RÁPIDA]:</span>
+<button class="px-space-md py-space-xs bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider" type="button">
+          [VER TODO (148)]
+        </button>
+<button class="px-space-md py-space-xs bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md uppercase tracking-wider" type="button">
+          [CALZADO (64)]
+        </button>
+<button class="px-space-md py-space-xs bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md uppercase tracking-wider" type="button">
+          [ROPA (52)]
+        </button>
+<button class="px-space-md py-space-xs bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md uppercase tracking-wider" type="button">
+          [ACCESORIOS GAMING (32)]
+        </button>
+</div>
+</section>
+<!-- 2. Barra de Filtros y Ordenación -->
+<section class="w-full bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Filter Controls -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface font-bold uppercase tracking-wider flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">tune</span> [FILTRAR]:
+          </span>
+<!-- Discount Filter Badges -->
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase hover:bg-surface-container-high" type="button">
+              [10% - 20%]
+            </button>
+<button class="px-space-sm py-1 bg-primary text-on-primary font-label-sm text-label-sm uppercase" type="button">
+              [20% - 40%] [x]
+            </button>
+<button class="px-space-sm py-1 bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase hover:bg-surface-container-high" type="button">
+              [50%+]
+            </button>
+</div>
+<!-- Vertical separator -->
+<div class="h-5 w-px bg-surface-container-highest hidden sm:block"></div>
+<!-- Dropdown Wireframes -->
+<div class="flex items-center gap-space-xs">
+<div class="bg-surface-container-low px-space-sm py-1 font-label-sm text-label-sm text-on-surface flex items-center gap-space-xs cursor-pointer">
+<span>[GÉNERO: TODOS]</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</div>
+<div class="bg-surface-container-low px-space-sm py-1 font-label-sm text-label-sm text-on-surface flex items-center gap-space-xs cursor-pointer">
+<span>[TALLA: SELECCIONAR]</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Sort and Layout Density Controls -->
+<div class="flex items-center justify-between lg:justify-end gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">[ORDENAR]:</span>
+<div class="bg-surface-container px-space-sm py-1 font-label-sm text-label-sm text-on-surface font-bold flex items-center gap-space-xs cursor-pointer">
+<span>[MAYOR DESCUENTO]</span>
+<span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+</div>
+</div>
+<div class="text-on-surface-variant font-label-sm text-label-sm">
+<span>MOSTRANDO 1-8 DE 36 ITEMS</span>
+</div>
+</div>
+</div>
+<!-- Active Filters Tag Strip -->
+<div class="pt-space-xs flex flex-wrap items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">[ACTIVOS]:</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest px-space-xs py-0.5 font-label-sm text-label-sm text-on-surface">
+          RANGO: 20%-40% <button class="hover:text-primary font-bold">✕</button>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest px-space-xs py-0.5 font-label-sm text-label-sm text-on-surface">
+          CATEGORÍA: TODOS <button class="hover:text-primary font-bold">✕</button>
+</span>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface underline uppercase ml-space-xs">
+          [LIMPIAR_TODO]
+        </button>
+</div>
+</section>
+<!-- 4. SECCIÓN ESPECIAL: ÚLTIMAS UNIDADES / FLASH DEALS (Promoted before main catalog) -->
+<section class="w-full bg-surface-container-lowest p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-3 h-3 bg-primary animate-pulse"></span>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase tracking-tight">
+              [VENTA FLASH // ÚLTIMAS UNIDADES]
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Liquidación acelerada de lotes residuales. Precios no acumulables.
+            </p>
+</div>
+</div>
+<!-- Wireframe Countdown Box -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs shrink-0 self-start md:self-auto">
+<span class="material-symbols-outlined text-on-surface text-[18px]">timer</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">[TERMINA EN]:</span>
+<div class="flex items-center gap-1 font-label-md text-label-md font-bold text-on-surface tracking-widest bg-surface-container-highest px-space-xs py-0.5">
+<span id="countdown-hours">02</span>
+<span>:</span>
+<span id="countdown-minutes">14</span>
+<span>:</span>
+<span id="countdown-seconds">35</span>
+</div>
+</div>
+</div>
+<!-- 3 Flash Deal Products -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Flash Item 1 -->
+<article class="bg-surface-container-lowest p-space-md flex flex-col justify-between shadow-sm relative group">
+<div class="absolute top-space-md left-space-md z-10 flex flex-col gap-1 items-start">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-50% FLASH]
+            </span>
+<span class="bg-surface-container-highest text-on-surface font-label-sm text-label-sm px-space-xs py-0.5">
+              [STOCK: 2 RESTANTES]
+            </span>
+</div>
+<!-- Wireframe Media Slot with Blueprint Cross -->
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Pro-Stride Pulse V2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/></div>
+<!-- Meta & Pricing -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>SKU: FLSH-0912</span>
+<span>CALZADO PRO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">
+              [PRO-STRIDE PULSE V2]
+            </h3>
+<div class="flex items-baseline gap-space-xs pt-space-xs">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$59.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$120.00</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-space-xs py-0.5 inline-block self-start">
+              [AHORRO: $60.01 // 50%]
+            </div>
+<!-- Size Selector / Action -->
+<div class="pt-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center font-label-sm text-label-sm text-on-surface-variant">
+<span>SELECCIÓN RÁPIDA:</span>
+<span>EUR</span>
+</div>
+<div class="grid grid-cols-4 gap-1">
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">41</button>
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">42</button>
+<button class="py-1 bg-surface-container-highest text-on-surface-variant line-through font-label-sm text-label-sm cursor-not-allowed" type="button">43</button>
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">44</button>
+</div>
+<button class="w-full mt-space-xs bg-primary text-on-primary py-space-sm font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-highest hover:text-on-surface transition-colors" type="button">
+                [COMPRAR AHORA]
+              </button>
+</div>
+</div>
+</article>
+<!-- Flash Item 2 -->
+<article class="bg-surface-container-lowest p-space-md flex flex-col justify-between shadow-sm relative group">
+<div class="absolute top-space-md left-space-md z-10 flex flex-col gap-1 items-start">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-45% FLASH]
+            </span>
+<span class="bg-surface-container-highest text-on-surface font-label-sm text-label-sm px-space-xs py-0.5">
+              [STOCK: 4 RESTANTES]
+            </span>
+</div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Chompa Aerotech Rain" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1WA0Ws8CCWjsnx0QTq-jy1r-Ye_snJDULmCBPwFis4mFbpbfJWEaTT0JYAxJKzbY1nWJa3c51x-L-vUB5vA-Bdq1_h-bKqGbt4OUyeDoOZukk1S3JYeF3iwu9TsDXe42nbKfYt2dfYAwyd0pfJp54euhBK53ZRGcU0vB6iHri2oexbZhZZ1GALUdcq3vhJvdTniwkeSP2F3fD8sNFHxjmekY_YqnEq8x296GHPxF-fc4w"/></div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>SKU: FLSH-8401</span>
+<span>ROPA TÉCNICA</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">
+              [CHOMPA AEROTECH RAIN]
+            </h3>
+<div class="flex items-baseline gap-space-xs pt-space-xs">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$76.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$140.00</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-space-xs py-0.5 inline-block self-start">
+              [AHORRO: $63.01 // 45%]
+            </div>
+<div class="pt-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center font-label-sm text-label-sm text-on-surface-variant">
+<span>SELECCIÓN RÁPIDA:</span>
+<span>TALLA</span>
+</div>
+<div class="grid grid-cols-4 gap-1">
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">S</button>
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">M</button>
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">L</button>
+<button class="py-1 bg-surface-container-highest text-on-surface-variant line-through font-label-sm text-label-sm cursor-not-allowed" type="button">XL</button>
+</div>
+<button class="w-full mt-space-xs bg-primary text-on-primary py-space-sm font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-highest hover:text-on-surface transition-colors" type="button">
+                [COMPRAR AHORA]
+              </button>
+</div>
+</div>
+</article>
+<!-- Flash Item 3 -->
+<article class="bg-surface-container-lowest p-space-md flex flex-col justify-between shadow-sm relative group">
+<div class="absolute top-space-md left-space-md z-10 flex flex-col gap-1 items-start">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-40% FLASH]
+            </span>
+<span class="bg-surface-container-highest text-on-surface font-label-sm text-label-sm px-space-xs py-0.5">
+              [STOCK: 1 RESTANTE]
+            </span>
+</div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Auriculares Kinetic Zero" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1Xp2aP-s5a8ExXhF-zfx-flIDO_CD6JMKjPDjN_SgUdgDWDzBPR-AjJtJ9vAgjWbAk7DUx4lM27WyzjgWEQBHu7u6sysyQHvJvsI7T1_zW6eN_X3hGJdA54gaYRTBpFi7tnO2QTY8qxEK5giF6KV3cxxCc8x2Q8skzwL_GtvSvZHLgOYIIr6A9mN6ZIMReubsY4h7zErcUbS0B-_fXRPpAxCHvUHHjFJ0vY6maUmdFlGg"/></div>
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>SKU: FLSH-3100</span>
+<span>GAMING AUDIO</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate">
+              [AURICULARES KINETIC ZERO]
+            </h3>
+<div class="flex items-baseline gap-space-xs pt-space-xs">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$53.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$89.99</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-space-xs py-0.5 inline-block self-start">
+              [AHORRO: $36.00 // 40%]
+            </div>
+<div class="pt-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center font-label-sm text-label-sm text-on-surface-variant">
+<span>SELECCIÓN RÁPIDA:</span>
+<span>COLOR</span>
+</div>
+<div class="grid grid-cols-2 gap-1">
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">[NEGRO]</button>
+<button class="py-1 bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-primary hover:text-on-primary transition-colors" type="button">[GRIS]</button>
+</div>
+<button class="w-full mt-space-xs bg-primary text-on-primary py-space-sm font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-highest hover:text-on-surface transition-colors" type="button">
+                [COMPRAR AHORA]
+              </button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 3. CUADRÍCULA DE PRODUCTOS REBAJADOS (Main Catalog Grid) -->
+<section class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface uppercase">[CATÁLOGO GENERAL EN REBAJAS]</span>
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-sm text-label-sm text-on-surface-variant">[FILTRADO: 36 ITEMS]</span>
+</div>
+</div>
+<!-- 4-Column Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-35%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Apex Flex Runner" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[HOMBRE]</span>
+<span>TRAINING</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[APEX FLEX RUNNER]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$77.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$119.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $42.00]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>TALLAS:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">40</span>
+<span class="px-1 bg-surface-container">41</span>
+<span class="px-1 bg-surface-container">42</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+<!-- Product 2 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-25%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Camiseta Pro Dri-Core" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1VLEXC570aE1_3omB7pQsdc0ZPCY1uZkHqaUK4_tVQFFBiC6D9Em5BNfPsVOjWtNuo1JJWTZr4gWYCFGZ2-yw_L_zYzB0SVEtXH4Rs7oOdSM07bfxbXZejuB9TYw2eKXiZxsXTEd0nx7YCi9_H7vEG8a4M5fq4CYHGjdOPKyG_wpQ6d78Ande_FCj81vfAm2DFjHKEy054bJSgCRtQg_fr5ZddhCBRRfhtrV9rjpigfqQ"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[UNISEX]</span>
+<span>ESPORTS</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[CAMISETA PRO DRI-CORE]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$37.49</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$49.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $12.50]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>TALLAS:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">S</span>
+<span class="px-1 bg-surface-container">M</span>
+<span class="px-1 bg-surface-container">L</span>
+<span class="px-1 bg-surface-container">XL</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+<!-- Product 3 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-30%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Mallas Compression-X" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1Vc5Ph5P9vZuNH6NyXDvBGweS-6Uxy6USq0Ok0cn_HHnIqpzMnLsCqnwqlqBGkQprkmugOAdYELvNIXukroaSiIqcn_m_Akx9xmXMMUXPYkqeRKaMwkqvOYFpyPoBlvHfhGTDot4i0dAPBPnvcKjous0xEVlDDCDZcASGp-q29UnLr5KUhhO4JOLNJXNnbaSd-1rrNdu-q4urMTFS4QCiB7paYXuyQxLmJhe6OxVncMlg"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[MUJER]</span>
+<span>FITNESS</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[MALLAS COMPRESSION-X]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$41.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$59.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $18.00]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>TALLAS:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">XS</span>
+<span class="px-1 bg-surface-container">S</span>
+<span class="px-1 bg-surface-container">M</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+<!-- Product 4 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-30%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Ratón Optical Glide 8K / Speed Edition" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1Xp2aP-s5a8ExXhF-zfx-flIDO_CD6JMKjPDjN_SgUdgDWDzBPR-AjJtJ9vAgjWbAk7DUx4lM27WyzjgWEQBHu7u6sysyQHvJvsI7T1_zW6eN_X3hGJdA54gaYRTBpFi7tnO2QTY8qxEK5giF6KV3cxxCc8x2Q8skzwL_GtvSvZHLgOYIIr6A9mN6ZIMReubsY4h7zErcUbS0B-_fXRPpAxCHvUHHjFJ0vY6maUmdFlGg"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[GAMING]</span>
+<span>PERIFÉRICOS</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[RATÓN OPTICAL GLIDE 8K]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$55.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$79.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $24.00]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>EDICIÓN:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">STD</span>
+<span class="px-1 bg-surface-container">RGB</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+<!-- Product 5 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-20%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Mochila Modular Rig / Running Jogger" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1XZlDNJeRhxw52LyUTXQLnEDhqD08col38icfN06cVXilqa498EakIuV_0Cjma9ZHlzHFWJjCd_tTuSq4pRMeBAT3eavmGtlSla7Rf4amtWbgNGNZuEck91jc04oHga6CLHyO7FvnuQXU5iFS8JrHN4QETT4SHgRqOZM8_v0d_ZnpEoIZczJGDwyWRu38oUO00QnVVPMCBa2JwRjZ39KHIxrAJrG5jaoCJZcwa2DCUW_w"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[ACCESORIOS]</span>
+<span>EQUIPAJE</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[MOCHILA MODULAR RIG 30L]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$64.00</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$80.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $16.00]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>COLOR:</span>
+<span class="font-mono">[BLACK_OPS]</span>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [AÑADIR A CESTA]
+            </button>
+</div>
+</article>
+<!-- Product 6 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-40%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Short de Velocidad 5" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1Vc5Ph5P9vZuNH6NyXDvBGweS-6Uxy6USq0Ok0cn_HHnIqpzMnLsCqnwqlqBGkQprkmugOAdYELvNIXukroaSiIqcn_m_Akx9xmXMMUXPYkqeRKaMwkqvOYFpyPoBlvHfhGTDot4i0dAPBPnvcKjous0xEVlDDCDZcASGp-q29UnLr5KUhhO4JOLNJXNnbaSd-1rrNdu-q4urMTFS4QCiB7paYXuyQxLmJhe6OxVncMlg"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[HOMBRE]</span>
+<span>RUNNING</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[SHORT DE VELOCIDAD 5"]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$26.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$44.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $18.00]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>TALLAS:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">S</span>
+<span class="px-1 bg-surface-container">M</span>
+<span class="px-1 bg-surface-container">L</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+<!-- Product 7 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-20%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Metaswift TR-X Women" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[MUJER]</span>
+<span>TRAINING</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[METASWIFT TR-X WOMEN]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$87.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$109.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $22.00]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>TALLAS:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">37</span>
+<span class="px-1 bg-surface-container">38</span>
+<span class="px-1 bg-surface-container">39</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+<!-- Product 8 -->
+<article class="bg-surface-container-lowest p-space-sm flex flex-col justify-between shadow-sm relative">
+<div class="absolute top-space-md left-space-md z-10">
+<span class="bg-primary text-on-primary font-label-sm text-label-sm font-bold px-space-xs py-0.5">
+              [-35%]
+            </span>
+</div>
+<div>
+<div class="relative w-full aspect-square bg-surface-container-low mb-space-sm flex items-center justify-center overflow-hidden"><img alt="Manga de Compresión / Jacket Tech" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida/AEtjO1WA0Ws8CCWjsnx0QTq-jy1r-Ye_snJDULmCBPwFis4mFbpbfJWEaTT0JYAxJKzbY1nWJa3c51x-L-vUB5vA-Bdq1_h-bKqGbt4OUyeDoOZukk1S3JYeF3iwu9TsDXe42nbKfYt2dfYAwyd0pfJp54euhBK53ZRGcU0vB6iHri2oexbZhZZ1GALUdcq3vhJvdTniwkeSP2F3fD8sNFHxjmekY_YqnEq8x296GHPxF-fc4w"/></div>
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>[GAMING]</span>
+<span>ACCESORIOS</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface truncate">[MANGA DE COMPRESIÓN AIM]</h4>
+<div class="flex items-baseline gap-space-xs pt-1">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">$16.24</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$24.99</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[AHORRAS $8.75]</span>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-[10px] font-label-sm text-on-surface-variant">
+<span>TALLAS:</span>
+<div class="flex gap-1">
+<span class="px-1 bg-surface-container">S/M</span>
+<span class="px-1 bg-surface-container">L/XL</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-md text-label-md py-space-xs uppercase transition-colors" type="button">
+              [SELECCIONAR]
+            </button>
+</div>
+</article>
+</div>
+</section>
+<!-- 5. PAGINACIÓN AL FINAL -->
+<nav aria-label="Navegación de ofertas" class="w-full bg-surface-container-lowest p-space-md shadow-sm flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">
+        [PÁGINA 1 DE 5 — TOTAL: 36 PRODUCTOS]
+      </div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-space-xs bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase opacity-50 cursor-not-allowed" disabled="" type="button">
+          [&lt; ANTERIOR]
+        </button>
+<div class="flex items-center gap-1 font-label-md text-label-md">
+<button class="w-8 h-8 flex items-center justify-center bg-primary text-on-primary" type="button">1</button>
+<button class="w-8 h-8 flex items-center justify-center bg-surface-container-low text-on-surface hover:bg-surface-container-high" type="button">2</button>
+<button class="w-8 h-8 flex items-center justify-center bg-surface-container-low text-on-surface hover:bg-surface-container-high" type="button">3</button>
+<span class="w-6 text-center text-on-surface-variant">...</span>
+<button class="w-8 h-8 flex items-center justify-center bg-surface-container-low text-on-surface hover:bg-surface-container-high" type="button">5</button>
+</div>
+<button class="px-space-sm py-space-xs bg-surface-container text-on-surface hover:bg-surface-container-highest font-label-sm text-label-sm uppercase transition-colors" type="button">
+          [SIGUIENTE &gt;]
+        </button>
+</div>
+<div class="hidden md:flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span>[IR A PÁG]:</span>
+<div class="bg-surface-container-low px-space-xs py-0.5 w-12 text-center text-on-surface font-mono">[ 1 ]</div>
+<button class="px-space-xs py-0.5 bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary uppercase" type="button">[IR]</button>
+</div>
+</nav>
+<!-- Blueprint Disclaimer Banner -->
+<aside class="w-full bg-surface-container-low p-space-sm text-center font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">
+      [ESPECIFICACIÓN WIREFRAME // PRECIOS Y DESCUENTOS CALCULADOS AUTOMÁTICAMENTE SEGÚN MOTOR DE REGLAS DE PROMOCIÓN]
+    </aside>
+</div>
+<!-- Countdown Timer Micro-Interaction -->
+<script>
+    (function initSaleTimer() {
+      let seconds = 35;
+      let minutes = 14;
+      let hours = 2;
+
+      const secEl = document.getElementById('countdown-seconds');
+      const minEl = document.getElementById('countdown-minutes');
+      const hrEl = document.getElementById('countdown-hours');
+
+      if (!secEl || !minEl || !hrEl) return;
+
+      setInterval(() => {
+        if (seconds > 0) {
+          seconds--;
+        } else {
+          seconds = 59;
+          if (minutes > 0) {
+            minutes--;
+          } else {
+            minutes = 59;
+            if (hours > 0) {
+              hours--;
+            } else {
+              hours = 2; // Loop for prototype purposes
+            }
+          }
+        }
+
+        secEl.textContent = String(seconds).padStart(2, '0');
+        minEl.textContent = String(minutes).padStart(2, '0');
+        hrEl.textContent = String(hours).padStart(2, '0');
+      }, 1000);
+    })();
+  </script>
+</div></main><footer class="w-full bg-black text-white shadow-xl"><div class="max-w-[1440px] mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[01 // PRODUCTOS]</div><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Zapatillas</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Ropa</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Accesorios</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Novedades</li></ul></div><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[02 // AYUDA]</div><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Estado de pedido</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Envíos y entregas</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Devoluciones</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Contacto</li></ul></div><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[03 // EMPRESA]</div><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Sobre nosotros</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Noticias</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Sostenibilidad</li></ul></div><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[04 // NEWSLETTER]</div><p class="font-body-sm text-body-sm text-neutral-400 mb-space-sm">Recibe actualizaciones técnicas y lanzamientos exclusivos.</p><div class="flex flex-col gap-space-xs"><div class="bg-neutral-900 border border-neutral-700 px-space-sm py-space-xs font-label-sm text-label-sm text-neutral-300">[CORREO_ELECTRONICO_INPUT]</div><button class="w-full bg-white text-black font-label-md text-label-md uppercase tracking-wider font-bold py-space-sm px-space-lg hover:bg-neutral-200 transition-colors" type="button">[SUSCRIBIRSE]</button></div></div></div><div class="pt-space-lg border-t border-neutral-900 flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-neutral-400"><div class="tracking-wider text-white font-medium">© 2025 NIKE PRO // LAB · TODOS LOS DERECHOS RESERVADOS</div><div class="flex flex-wrap items-center gap-space-md"><span class="hover:text-white cursor-pointer">[TÉRMINOS]</span><span class="hover:text-white cursor-pointer">[PRIVACIDAD]</span><span class="hover:text-white cursor-pointer">[GUÍA_TALLAS]</span><span class="hover:text-white cursor-pointer">[COOKIES]</span></div></div></div></footer></body></html>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary-fixed-variant":"#55442d","surface-container-highest":"#e0e2e6","on-primary-container":"#7d8497","error-container":"#ffdad6","primary-fixed-dim":"#c0c6db","tertiary-fixed":"#f9debf","primary-container":"#141b2b","on-tertiary-fixed":"#261906","primary":"#000000","on-background":"#191c1f","background":"#f7f9fd","surface-container-lowest":"#ffffff","on-error-container":"#93000a","primary-fixed":"#dce2f7","surface-container-high":"#e6e8ec","surface-tint":"#575e70","surface":"#f7f9fd","on-primary-fixed-variant":"#404758","tertiary-fixed-dim":"#dcc2a4","on-primary":"#ffffff","surface-dim":"#d8dade","on-error":"#ffffff","on-secondary":"#ffffff","error":"#ba1a1a","outline-variant":"#c6c6cd","secondary-fixed":"#dce3f0","surface-variant":"#e0e2e6","secondary-container":"#dce3f0","on-secondary-fixed":"#151c25","tertiary-container":"#261906","inverse-on-surface":"#eff1f5","on-tertiary":"#ffffff","on-surface":"#191c1f","surface-container":"#eceef2","inverse-surface":"#2d3134","inverse-primary":"#c0c6db","outline":"#76777d","on-secondary-fixed-variant":"#404752","surface-container-low":"#f2f4f8","on-tertiary-container":"#968065","on-primary-fixed":"#141b2b","on-surface-variant":"#45464c","secondary":"#585f6a","secondary-fixed-dim":"#c0c7d3","tertiary":"#000000","surface-bright":"#f7f9fd","on-secondary-container":"#5e6570"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-sm":"1rem","space-lg":"1.5rem","margin":"2rem","space-md":"1rem","gutter":"1.5rem","gutter-sm":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","space-xl":"2.5rem"},fontFamily:{"headline-xl-mobile":["Space Grotesk"],"label-md":["JetBrains Mono"],"body-md":["Inter"],"headline-sm":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Space Grotesk"],"headline-lg":["Space Grotesk"],"label-sm":["JetBrains Mono"],"headline-xl":["Space Grotesk"],"headline-md":["Space Grotesk"]},fontSize:{"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.02em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.06em","fontWeight":"500"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-black text-white shadow-md"><div class="h-16 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="inline-flex items-center justify-center px-space-sm py-space-xs bg-white text-black font-label-md text-label-md tracking-wider uppercase font-bold" data-path="inicio" href="#">NIKE PRO // LAB</a><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-neutral-800 text-white font-bold"><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="inicio" href="#">Inicio</a><a class="px-space-sm py-space-xs bg-neutral-800 text-white font-label-md text-label-md uppercase tracking-wider transition-colors font-bold" data-path="catalogo" href="#">Catálogo</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="hombre" href="#">Hombre</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="mujer" href="#">Mujer</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="ofertas" href="#">Ofertas</a><a class="px-space-sm py-space-xs text-neutral-400 font-label-md text-label-md uppercase tracking-wider hover:bg-neutral-800 hover:text-white transition-colors" data-path="gaming" href="#">Gaming</a></nav></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center bg-neutral-900 border border-neutral-700 px-space-sm py-space-xs w-56 lg:w-64"><span class="material-symbols-outlined text-neutral-400 text-[18px] mr-space-xs">search</span><span class="font-label-sm text-label-sm text-neutral-400 uppercase tracking-wider select-none">[BUSCAR / SEARCH...]</span></div><div class="flex items-center gap-space-sm"><a class="hidden sm:inline-flex items-center px-space-sm py-space-xs text-neutral-300 font-label-sm text-label-sm uppercase hover:bg-neutral-800 hover:text-white transition-colors" data-path="cuenta" href="#">[Cuenta]</a><a class="w-8 h-8 flex items-center justify-center text-neutral-300 hover:bg-neutral-800 hover:text-white transition-colors" data-path="favoritos" href="#" title="Favoritos"><span class="material-symbols-outlined text-[20px]">favorite</span></a><a class="inline-flex items-center gap-space-xs px-space-sm py-space-xs text-white font-label-sm text-label-sm uppercase hover:bg-neutral-800 transition-colors" data-path="cesta" href="#"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span>[Cesta (0)]</span></a><div class="w-8 h-8 rounded-full bg-white text-black flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-black text-[18px]">person</span></div></div></div></div></header><main class="w-full pt-16 flex-1 bg-surface"><div class="flex flex-col w-full">
+<!-- Status & Structural Wireframe Header Banner -->
+<div class="w-full bg-surface-container-high py-space-xs px-margin">
+<div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 bg-primary"></span>
+<span>VIEWPORT: DESKTOP_PDP_SPEC_V3</span>
+<span>//</span>
+<span>STATUS: WIREFRAME_STRUCTURAL_L2</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span>GRID: 12-COL DUAL-PANE (6:6 SPLIT)</span>
+<span>SKU: APX-GMNG-8802</span>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto w-full px-margin py-space-lg flex flex-col gap-space-xl">
+<!-- 1. Breadcrumbs Component -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-label-md text-label-md uppercase tracking-wider text-on-surface-variant bg-surface-container-lowest p-space-sm shadow-sm">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>Inicio</span>
+</a>
+<span class="text-outline-variant font-label-sm">/</span>
+<a class="hover:text-primary transition-colors" href="#">Catálogo</a>
+<span class="text-outline-variant font-label-sm">/</span>
+<a class="hover:text-primary transition-colors" href="#">Calzado Gaming</a>
+<span class="text-outline-variant font-label-sm">/</span>
+<span class="text-primary font-bold">Apex Performance Pro Sneaker</span>
+<span class="ml-auto font-label-sm text-label-sm text-outline">[PATH_INDEX: 04]</span>
+</nav>
+<!-- 2. Main PDP Two-Column Split (6 Media Grid / 6 Buy Box) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- LEFT COLUMN: Product Gallery (Wireframe Blueprint) -->
+<section class="lg:col-span-6 flex flex-col gap-space-md">
+<!-- Main Large Image Container -->
+<div class="w-full bg-surface-container-low shadow-sm p-space-md flex flex-col gap-space-xs">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm pb-space-xs">
+<span>[MEDIA_VIEWPORT // PRIMARY]</span>
+<span>RATIO: 1:1 · 800x800px</span>
+</div>
+<!-- Technical Schematic Wireframe Container -->
+<div class="relative w-full aspect-square bg-black flex items-center justify-center overflow-hidden"><img alt="Apex Pro Hybrid Gaming Sneaker" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1Xp2aP-s5a8ExXhF-zfx-flIDO_CD6JMKjPDjN_SgUdgDWDzBPR-AjJtJ9vAgjWbAk7DUx4lM27WyzjgWEQBHu7u6sysyQHvJvsI7T1_zW6eN_X3hGJdA54gaYRTBpFi7tnO2QTY8qxEK5giF6KV3cxxCc8x2Q8skzwL_GtvSvZHLgOYIIr6A9mN6ZIMReubsY4h7zErcUbS0B-_fXRPpAxCHvUHHjFJ0vY6maUmdFlGg"/><div class="absolute top-2 left-2 font-label-sm text-label-sm bg-black/80 text-white px-2 py-0.5">TL // 0,0</div><div class="absolute bottom-2 right-2 font-label-sm text-label-sm bg-black/80 text-white px-2 py-0.5">BR // 800,800</div><div class="absolute top-2 right-2 flex items-center gap-1 bg-black/80 text-white px-2 py-1 shadow-sm backdrop-blur-sm cursor-pointer hover:bg-black transition-colors"><span class="material-symbols-outlined text-[16px] text-white">zoom_in</span><span class="font-label-sm text-label-sm uppercase font-bold">ZOOM</span></div></div>
+<div class="flex justify-between items-center font-label-sm text-label-sm text-on-surface-variant pt-space-xs">
+<span>ZOOM_LEVEL: 1.0X (READY)</span>
+<span>FORMAT: WEBP // RES: HIGH</span>
+</div>
+</div>
+<!-- 4 Secondary Thumbnail Placeholders -->
+<div class="grid grid-cols-4 gap-space-sm">
+<!-- Thumb 1 (Active) -->
+<div class="bg-surface-container-lowest p-space-xs shadow-sm flex flex-col gap-1 cursor-pointer"><div class="relative aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Vista Lateral" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/></div><div class="bg-primary text-on-primary text-center font-label-sm text-label-sm py-0.5 truncate font-bold">[LATERAL]</div></div>
+<!-- Thumb 2 -->
+<div class="bg-surface-container-low p-space-xs hover:bg-surface-container-lowest transition-colors cursor-pointer flex flex-col gap-1"><div class="relative aspect-square bg-neutral-900 flex items-center justify-center overflow-hidden"><img alt="Vista Frontal" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1Xp2aP-s5a8ExXhF-zfx-flIDO_CD6JMKjPDjN_SgUdgDWDzBPR-AjJtJ9vAgjWbAk7DUx4lM27WyzjgWEQBHu7u6sysyQHvJvsI7T1_zW6eN_X3hGJdA54gaYRTBpFi7tnO2QTY8qxEK5giF6KV3cxxCc8x2Q8skzwL_GtvSvZHLgOYIIr6A9mN6ZIMReubsY4h7zErcUbS0B-_fXRPpAxCHvUHHjFJ0vY6maUmdFlGg"/></div><div class="bg-surface-container-high text-on-surface text-center font-label-sm text-label-sm py-0.5 truncate">[FRONTAL]</div></div>
+<!-- Thumb 3 -->
+<div class="bg-surface-container-low p-space-xs hover:bg-surface-container-lowest transition-colors cursor-pointer flex flex-col gap-1"><div class="relative aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Vista Suela" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/></div><div class="bg-surface-container-high text-on-surface text-center font-label-sm text-label-sm py-0.5 truncate">[SUELA]</div></div>
+<!-- Thumb 4 -->
+<div class="bg-surface-container-low p-space-xs hover:bg-surface-container-lowest transition-colors cursor-pointer flex flex-col gap-1"><div class="relative aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Vista Detalle" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1Vc5Ph5P9vZuNH6NyXDvBGweS-6Uxy6USq0Ok0cn_HHnIqpzMnLsCqnwqlqBGkQprkmugOAdYELvNIXukroaSiIqcn_m_Akx9xmXMMUXPYkqeRKaMwkqvOYFpyPoBlvHfhGTDot4i0dAPBPnvcKjous0xEVlDDCDZcASGp-q29UnLr5KUhhO4JOLNJXNnbaSd-1rrNdu-q4urMTFS4QCiB7paYXuyQxLmJhe6OxVncMlg"/></div><div class="bg-surface-container-high text-on-surface text-center font-label-sm text-label-sm py-0.5 truncate">[DETALLE]</div></div>
+</div>
+<!-- Wireframe Tech Diagram / Spec Box -->
+<div class="p-space-md bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">architecture</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold uppercase text-on-surface">360° INSPECTOR / MOTOR 3D</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Esquema ortogonal disponible para validación de calce</span>
+</div>
+</div>
+<button class="bg-surface-container-high text-on-surface px-space-sm py-space-xs font-label-sm text-label-sm uppercase hover:bg-surface-container-highest transition-colors" type="button">
+            [VER_MODELO_CAD]
+          </button>
+</div>
+</section>
+<!-- RIGHT COLUMN: Product Information & Buy Box -->
+<section class="lg:col-span-6 flex flex-col gap-space-md">
+<!-- Buy Box Panel Container -->
+<div class="bg-surface-container-lowest shadow-sm p-space-lg flex flex-col gap-space-md">
+<!-- Category & Metadata Tagging -->
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-high text-on-surface font-label-sm text-label-sm uppercase px-space-sm py-0.5 tracking-wider font-semibold">
+              // GAMING &amp; ESPORTS FOOTWEAR
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold tracking-wider">
+              [STOCK: DISPONIBLE // 42_UNIDADES]
+            </span>
+</div>
+<!-- Product Title H1 & Structural Info -->
+<div class="flex flex-col gap-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight uppercase">
+              Apex Pro Hybrid Gaming Sneaker
+            </h1>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm uppercase">
+<span>EDICIÓN COMPETICIÓN TEMPORADA 2025</span>
+<span>•</span>
+<span>CALCE ERGONÓMICO</span>
+</div>
+</div>
+<!-- Price & Reviews Block -->
+<div class="flex flex-wrap items-baseline justify-between gap-space-sm py-space-xs bg-surface-container-low px-space-md">
+<div class="flex items-baseline gap-space-sm">
+<span class="font-headline-xl text-headline-xl text-on-surface font-bold tracking-tight">$149.99</span>
+<span class="font-label-md text-label-md text-on-surface-variant line-through">$179.99</span>
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-space-xs uppercase font-bold">-16% OFF</span>
+</div>
+<!-- Wireframe Star Ratings -->
+<div class="flex items-center gap-space-xs">
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface">4.8</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(128 RESEÑAS)</span>
+</div>
+</div>
+<!-- Color Selector Section -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md uppercase">
+<span class="text-on-surface font-bold">COLOR ESCOGIDO: <span class="font-normal text-on-surface-variant">[01 // CYBER_STEEL_GREY]</span></span>
+<span class="text-on-surface-variant font-label-sm">3 VARIANTES</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<!-- Color 1: Active Wireframe Selection -->
+<div class="p-1 bg-surface-container-lowest shadow-md flex items-center justify-center cursor-pointer">
+<div class="w-12 h-12 bg-primary flex items-center justify-center relative">
+<span class="material-symbols-outlined text-on-primary text-[18px]">check</span>
+</div>
+</div>
+<!-- Color 2 -->
+<div class="p-1 bg-surface-container hover:bg-surface-container-high transition-colors flex items-center justify-center cursor-pointer">
+<div class="w-12 h-12 bg-secondary-fixed-dim flex items-center justify-center">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed">02</span>
+</div>
+</div>
+<!-- Color 3 -->
+<div class="p-1 bg-surface-container hover:bg-surface-container-high transition-colors flex items-center justify-center cursor-pointer">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">03</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Size Selector Section -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<div class="flex items-center justify-between font-label-md text-label-md uppercase">
+<span class="text-on-surface font-bold">SELECCIONAR TALLA (EU)</span>
+<button class="flex items-center gap-1 text-primary hover:underline font-label-sm text-label-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">straighten</span>
+<span>[GUÍA DE TALLAS]</span>
+</button>
+</div>
+<!-- Size Grid Matrix -->
+<div class="grid grid-cols-4 sm:grid-cols-8 gap-space-xs" id="size-matrix">
+<!-- Size 38 (Available) -->
+<button class="h-10 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">
+                38
+              </button>
+<!-- Size 39 (Available) -->
+<button class="h-10 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">
+                39
+              </button>
+<!-- Size 40 (Available) -->
+<button class="h-10 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">
+                40
+              </button>
+<!-- Size 41 (Available) -->
+<button class="h-10 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">
+                41
+              </button>
+<!-- Size 42 (Selected State) -->
+<button class="h-10 bg-primary text-on-primary font-label-md text-label-md font-bold flex items-center justify-center shadow-md" type="button">
+                42
+              </button>
+<!-- Size 43 (Available) -->
+<button class="h-10 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors" type="button">
+                43
+              </button>
+<!-- Size 44 (Out of Stock schematic) -->
+<div class="relative h-10 bg-surface-container-highest text-on-surface-variant/40 font-label-md text-label-md flex items-center justify-center cursor-not-allowed select-none">
+<span class="line-through">44</span>
+<span class="absolute bottom-0 text-[8px] font-label-sm uppercase leading-none pb-0.5">AGOT</span>
+</div>
+<!-- Size 45 (Out of Stock schematic) -->
+<div class="relative h-10 bg-surface-container-highest text-on-surface-variant/40 font-label-md text-label-md flex items-center justify-center cursor-not-allowed select-none">
+<span class="line-through">45</span>
+<span class="absolute bottom-0 text-[8px] font-label-sm uppercase leading-none pb-0.5">AGOT</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span class="flex items-center gap-1">
+<span class="w-2.5 h-2.5 bg-primary"></span> SELECCIONADO
+              </span>
+<span class="flex items-center gap-1">
+<span class="w-2.5 h-2.5 bg-surface-container"></span> DISPONIBLE
+              </span>
+<span class="flex items-center gap-1">
+<span class="w-2.5 h-2.5 bg-surface-container-highest"></span> AGOTADO
+              </span>
+</div>
+</div>
+<!-- Quantity Selector & Action Controls Row -->
+<div class="flex flex-col sm:flex-row items-stretch gap-space-sm pt-space-xs">
+<!-- Stepper Container -->
+<div class="flex items-center bg-surface-container-low p-1 w-full sm:w-36 justify-between">
+<button class="w-10 h-10 bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center font-label-lg text-label-lg font-bold" id="qty-dec" type="button">
+                -
+              </button>
+<div class="flex-1 text-center font-label-md text-label-md font-bold text-on-surface" id="qty-val">
+                1
+              </div>
+<button class="w-10 h-10 bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center font-label-lg text-label-lg font-bold" id="qty-inc" type="button">
+                +
+              </button>
+</div>
+<!-- Full-Width Add To Bag Primary Button -->
+<button class="flex-1 bg-primary text-on-primary py-space-sm px-space-lg font-label-md text-label-md uppercase tracking-wider font-bold hover:bg-surface-container-highest hover:text-on-surface transition-colors flex items-center justify-center gap-space-sm shadow-sm" type="button">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>[AÑADIR A LA CESTA]</span>
+</button>
+<!-- Secondary Favorite Action -->
+<button class="w-full sm:w-12 h-12 bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors" title="Añadir a lista de deseos" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite_border</span>
+</button>
+</div>
+<!-- Shipping Wireframe Assurance Strip -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<div class="bg-surface-container-low p-space-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">local_shipping</span>
+<span>ENVÍO GRATUITO ESTÁNDAR</span>
+</div>
+<div class="bg-surface-container-low p-space-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">replay</span>
+<span>DEVOLUCIONES: 30 DÍAS</span>
+</div>
+</div>
+</div>
+<!-- Technical Accordion Modules -->
+<div class="flex flex-col gap-space-xs">
+<!-- Accordion 1: Product Description -->
+<details class="group bg-surface-container-lowest shadow-sm" open="">
+<summary class="flex justify-between items-center p-space-md cursor-pointer select-none font-label-md text-label-md font-bold uppercase text-on-surface hover:bg-surface-container-low transition-colors list-none">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline">[01]</span>
+<span>DESCRIPCIÓN DEL PRODUCTO</span>
+</div>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-[20px]">expand_more</span>
+</summary>
+<div class="p-space-md pt-0 text-on-surface-variant font-body-md text-body-md space-y-space-xs bg-surface-container-lowest">
+<p>
+                Zapatilla técnica optimizada para largas sesiones de esports y movilidad urbana activa. Integra un chasis estabilizador de talón rígido, ventilación perimetral por microporos y suela con coeficiente de tracción dinámica formulado para plataformas antideslizantes.
+              </p>
+<div class="font-label-sm text-label-sm bg-surface-container-low p-space-xs text-on-surface">
+                MODO_USO: COMPETICIÓN EN ARENA // RENDIMIENTO PEDAL Y DESCANSO ERGONÓMICO.
+              </div>
+</div>
+</details>
+<!-- Accordion 2: Materials & Specs -->
+<details class="group bg-surface-container-lowest shadow-sm">
+<summary class="flex justify-between items-center p-space-md cursor-pointer select-none font-label-md text-label-md font-bold uppercase text-on-surface hover:bg-surface-container-low transition-colors list-none">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline">[02]</span>
+<span>CARACTERÍSTICAS Y MATERIALES</span>
+</div>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-[20px]">expand_more</span>
+</summary>
+<div class="p-space-md pt-0 text-on-surface-variant font-body-sm text-body-sm space-y-space-xs bg-surface-container-lowest">
+<div class="grid grid-cols-2 gap-space-xs">
+<div class="bg-surface-container-low p-space-xs">
+<div class="font-label-sm text-label-sm font-bold text-on-surface">CORTE EXTERIOR</div>
+<div>Malla balística transpirable + TPU</div>
+</div>
+<div class="bg-surface-container-low p-space-xs">
+<div class="font-label-sm text-label-sm font-bold text-on-surface">ENTRESUELA</div>
+<div>Polímero de retorno reactivo 45C</div>
+</div>
+<div class="bg-surface-container-low p-space-xs">
+<div class="font-label-sm text-label-sm font-bold text-on-surface">PESO MEDIO</div>
+<div>284g (Talla 42 EU)</div>
+</div>
+<div class="bg-surface-container-low p-space-xs">
+<div class="font-label-sm text-label-sm font-bold text-on-surface">DROP</div>
+<div>6 mm anatómico</div>
+</div>
+</div>
+</div>
+</details>
+<!-- Accordion 3: Shipping & Returns -->
+<details class="group bg-surface-container-lowest shadow-sm">
+<summary class="flex justify-between items-center p-space-md cursor-pointer select-none font-label-md text-label-md font-bold uppercase text-on-surface hover:bg-surface-container-low transition-colors list-none">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline">[03]</span>
+<span>GUÍA DE ENVÍO Y DEVOLUCIONES</span>
+</div>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-[20px]">expand_more</span>
+</summary>
+<div class="p-space-md pt-0 text-on-surface-variant font-body-sm text-body-sm space-y-space-xs bg-surface-container-lowest">
+<ul class="list-disc pl-space-md space-y-1">
+<li>Despacho en 24/48 horas hábiles para órdenes confirmadas antes de las 14:00 CET.</li>
+<li>Devoluciones gratuitas en centro logístico local dentro del plazo de 30 días naturales.</li>
+<li>Embalaje certificado libre de plásticos 100% cartón estructural reciclado.</li>
+</ul>
+</div>
+</details>
+</div>
+</section>
+</div>
+<!-- 3. Bottom Section: Related / Combinable Products (4 Cards Grid) -->
+<section class="flex flex-col gap-space-md pt-space-lg">
+<!-- Section Header -->
+<div class="flex flex-wrap items-end justify-between gap-space-sm bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">// RECOMENDACIONES DE PLATAFORMA</span>
+<h2 class="font-headline-md text-headline-md text-on-surface uppercase tracking-tight">
+            Productos Relacionados y Combinables
+          </h2>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm">
+<span class="bg-surface-container-high px-space-xs py-1 text-on-surface uppercase font-bold">[CÓDIGO_LOTE: REC_ESP_04]</span>
+<a class="bg-primary text-on-primary px-space-sm py-1 uppercase hover:bg-surface-container-highest hover:text-on-surface transition-colors" href="#">
+            VER TODOS (16)
+          </a>
+</div>
+</div>
+<!-- 4 Product Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Related Card 1 -->
+<div class="bg-surface-container-lowest shadow-sm flex flex-col p-space-sm gap-space-xs">
+<!-- Thumbnail Schematic -->
+<div class="relative w-full aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Apex Drift Lite" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1UILY-kPQfjxGfgK156YLQgRo00xrByfW7sj-qr1IxD1RPVgcflpnjGqslZG389QX6wFnb1LYEo4sPzy_kkzSby_tKMorymhnjcqPsjG9GjM6gmTAnPLBVzMDX8ONIxfeTtpzTq1JvPF5UzSUnwBqQJCW0wwtkn34WFXO2qphDeZDRfoN1XGg0t-soRrnPGxGtSEl_srCZtONxIzw14NxBqcLK9BHrLYXRRDui5txLHvw"/><span class="absolute top-1 left-1 bg-black text-white font-label-sm text-[10px] px-1 font-bold">CALZADO</span></div>
+<!-- Card Info -->
+<div class="flex flex-col gap-1 pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">FOOTWEAR // LOW</span>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate uppercase">Apex Drift Lite</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">$119.99</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 TALLAS</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-sm text-label-sm py-space-xs uppercase transition-colors" type="button">
+            [VER DETALLE]
+          </button>
+</div>
+<!-- Related Card 2 -->
+<div class="bg-surface-container-lowest shadow-sm flex flex-col p-space-sm gap-space-xs">
+<!-- Thumbnail Schematic -->
+<div class="relative w-full aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Esports Compression Socks / Gear" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VLEXC570aE1_3omB7pQsdc0ZPCY1uZkHqaUK4_tVQFFBiC6D9Em5BNfPsVOjWtNuo1JJWTZr4gWYCFGZ2-yw_L_zYzB0SVEtXH4Rs7oOdSM07bfxbXZejuB9TYw2eKXiZxsXTEd0nx7YCi9_H7vEG8a4M5fq4CYHGjdOPKyG_wpQ6d78Ande_FCj81vfAm2DFjHKEy054bJSgCRtQg_fr5ZddhCBRRfhtrV9rjpigfqQ"/><span class="absolute top-1 left-1 bg-black text-white font-label-sm text-[10px] px-1 font-bold">ACCESORIOS</span></div>
+<!-- Card Info -->
+<div class="flex flex-col gap-1 pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">TEXTIL // COMPRESIÓN</span>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate uppercase">Esports Compression Socks</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">$24.99</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PACK X2</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-sm text-label-sm py-space-xs uppercase transition-colors" type="button">
+            [VER DETALLE]
+          </button>
+</div>
+<!-- Related Card 3 -->
+<div class="bg-surface-container-lowest shadow-sm flex flex-col p-space-sm gap-space-xs">
+<!-- Thumbnail Schematic -->
+<div class="relative w-full aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Pro Team Tactical Hoodie" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WA0Ws8CCWjsnx0QTq-jy1r-Ye_snJDULmCBPwFis4mFbpbfJWEaTT0JYAxJKzbY1nWJa3c51x-L-vUB5vA-Bdq1_h-bKqGbt4OUyeDoOZukk1S3JYeF3iwu9TsDXe42nbKfYt2dfYAwyd0pfJp54euhBK53ZRGcU0vB6iHri2oexbZhZZ1GALUdcq3vhJvdTniwkeSP2F3fD8sNFHxjmekY_YqnEq8x296GHPxF-fc4w"/><span class="absolute top-1 left-1 bg-black text-white font-label-sm text-[10px] px-1 font-bold">ROPA</span></div>
+<!-- Card Info -->
+<div class="flex flex-col gap-1 pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">APPAREL // HOODIE</span>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate uppercase">Pro Team Tactical Hoodie</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">$89.99</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">S/M/L/XL</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-sm text-label-sm py-space-xs uppercase transition-colors" type="button">
+            [VER DETALLE]
+          </button>
+</div>
+<!-- Related Card 4 -->
+<div class="bg-surface-container-lowest shadow-sm flex flex-col p-space-sm gap-space-xs">
+<!-- Thumbnail Schematic -->
+<div class="relative w-full aspect-square bg-neutral-100 flex items-center justify-center overflow-hidden"><img alt="Apex Kinetic Pants &amp; Performance Gear" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XZlDNJeRhxw52LyUTXQLnEDhqD08col38icfN06cVXilqa498EakIuV_0Cjma9ZHlzHFWJjCd_tTuSq4pRMeBAT3eavmGtlSla7Rf4amtWbgNGNZuEck91jc04oHga6CLHyO7FvnuQXU5iFS8JrHN4QETT4SHgRqOZM8_v0d_ZnpEoIZczJGDwyWRu38oUO00QnVVPMCBa2JwRjZ39KHIxrAJrG5jaoCJZcwa2DCUW_w"/><span class="absolute top-1 left-1 bg-black text-white font-label-sm text-[10px] px-1 font-bold">PANTALONES</span></div>
+<!-- Card Info -->
+<div class="flex flex-col gap-1 pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">UPGRADE // INSOLE</span>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate uppercase">Apex Kinetic Foam Insole</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">$29.99</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">UNIVERSAL</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface font-label-sm text-label-sm py-space-xs uppercase transition-colors" type="button">
+            [VER DETALLE]
+          </button>
+</div>
+</div>
+</section>
+<!-- Technical Wireframe Footing Telemetry Data -->
+<div class="bg-surface-container-lowest p-space-md shadow-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span class="font-bold text-primary">// TELEMETRÍA PDP:</span>
+<span>LATENCIA: 12ms</span>
+<span>•</span>
+<span>MODAL SIZE_CHART: READY</span>
+</div>
+<div>
+<span>ESQUEMA MONOCROMÁTICO ESTRICTO // DESIGN SYSTEM TOKENS SYNCED</span>
+</div>
+</div>
+</div>
+<script>
+    (function initPDPInteractions() {
+      // Quantity selector interaction
+      const qtyVal = document.getElementById('qty-val');
+      const incBtn = document.getElementById('qty-inc');
+      const decBtn = document.getElementById('qty-dec');
+      
+      let count = 1;
+
+      if (incBtn && decBtn && qtyVal) {
+        incBtn.addEventListener('click', () => {
+          if (count < 10) {
+            count++;
+            qtyVal.textContent = count;
+          }
+        });
+
+        decBtn.addEventListener('click', () => {
+          if (count > 1) {
+            count--;
+            qtyVal.textContent = count;
+          }
+        });
+      }
+
+      // Size selector interaction for interactive wireframe feel
+      const sizeMatrix = document.getElementById('size-matrix');
+      if (sizeMatrix) {
+        const buttons = sizeMatrix.querySelectorAll('button');
+        buttons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            buttons.forEach(b => {
+              b.className = 'h-10 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center transition-colors';
+            });
+            btn.className = 'h-10 bg-primary text-on-primary font-label-md text-label-md font-bold flex items-center justify-center shadow-md';
+          });
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-black text-white shadow-xl"><div class="max-w-[1440px] mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[01 // PRODUCTOS]</div><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Zapatillas</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Ropa</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Accesorios</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Novedades</li></ul></div><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[02 // AYUDA]</div><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Estado de pedido</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Envíos y entregas</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Devoluciones</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Contacto</li></ul></div><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[03 // EMPRESA]</div><ul class="space-y-space-sm font-body-sm text-body-sm"><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Sobre nosotros</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Noticias</li><li class="text-neutral-400 hover:text-white transition-colors cursor-pointer">Sostenibilidad</li></ul></div><div><div class="font-label-md text-label-md font-bold uppercase tracking-wider text-white mb-space-md">[04 // NEWSLETTER]</div><p class="font-body-sm text-body-sm text-neutral-400 mb-space-sm">Recibe actualizaciones técnicas y lanzamientos exclusivos.</p><div class="flex flex-col gap-space-xs"><div class="bg-neutral-900 border border-neutral-700 px-space-sm py-space-xs font-label-sm text-label-sm text-neutral-300">[CORREO_ELECTRONICO_INPUT]</div><button class="w-full bg-white text-black font-label-md text-label-md uppercase tracking-wider font-bold py-space-sm px-space-lg hover:bg-neutral-200 transition-colors" type="button">[SUSCRIBIRSE]</button></div></div></div><div class="pt-space-lg border-t border-neutral-900 flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-neutral-400"><div class="tracking-wider text-white font-medium">© 2025 NIKE PRO // LAB · TODOS LOS DERECHOS RESERVADOS</div><div class="flex flex-wrap items-center gap-space-md"><span class="hover:text-white cursor-pointer">[TÉRMINOS]</span><span class="hover:text-white cursor-pointer">[PRIVACIDAD]</span><span class="hover:text-white cursor-pointer">[GUÍA_TALLAS]</span><span class="hover:text-white cursor-pointer">[COOKIES]</span></div></div></div></footer></body></html>

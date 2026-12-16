@@ -1,0 +1,338 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Air Zoom Velocity - Zapatillas de alto rendimiento. Compra en AKTION.">
+  <title>AKTION | Air Zoom Velocity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Aktion inicio">
+        <img src="images/logo.svg" alt="Aktion" class="brand-logo">
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav-link" href="oferta.html">Ofertas</a></li>
+          <li><a class="nav-link active" aria-current="page" href="detalle.html">Producto</a></li>
+          <li><a class="nav-link" href="cesta.html">Cesta</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search" role="search">
+          <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          <input type="text" id="global-search" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+        <a class="header-icon" href="catalogo.html" aria-label="Ver favoritos">
+          <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+        </a>
+        <a class="header-icon" href="cesta.html" aria-label="Ir a la cesta">
+          <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Migas de pan">
+          <a href="index.html">Inicio</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="catalogo.html">Catálogo</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="current" aria-current="page" id="breadcrumb-product">Air Zoom Velocity</span>
+        </nav>
+        <h1 class="page-title" style="font-size: clamp(28px,4vw,44px);">Detalle del producto</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="detail-layout">
+          <!-- GALERÍA -->
+          <div class="gallery">
+            <div class="gallery-main">
+              <img id="main-product-image" src="images/product-1.jpg" alt="Air Zoom Velocity vista principal">
+            </div>
+            <div class="gallery-thumbs" aria-label="Vistas del producto">
+              <button class="thumb-btn active" data-image="images/product-1.jpg" aria-label="Vista 1" aria-pressed="true">
+                <img src="images/product-1.jpg" alt="Vista 1 Air Zoom Velocity">
+              </button>
+              <button class="thumb-btn" data-image="images/product-2.jpg" aria-label="Vista 2" aria-pressed="false">
+                <img src="images/product-2.jpg" alt="Vista 2 zapatilla deportiva">
+              </button>
+              <button class="thumb-btn" data-image="images/product-3.jpg" aria-label="Vista 3" aria-pressed="false">
+                <img src="images/product-3.jpg" alt="Vista 3 zapatilla deportiva">
+              </button>
+              <button class="thumb-btn" data-image="images/product-5.jpg" aria-label="Vista 4" aria-pressed="false">
+                <img src="images/product-5.jpg" alt="Vista 4 zapatilla deportiva">
+              </button>
+            </div>
+          </div>
+
+          <!-- INFO -->
+          <div class="product-info" id="product-detail"
+               data-id="1" data-name="Air Zoom Velocity" data-price="149.99" data-image="images/product-1.jpg" data-category="Zapatillas Running">
+            <span class="p-category" id="detail-category">Zapatillas Running</span>
+            <h1 id="detail-name">Air Zoom Velocity</h1>
+
+            <div class="price-block">
+              <span class="price-current" id="detail-price">149,99 €</span>
+              <span class="price-before" id="detail-old-price">179,99 €</span>
+              <span class="badge" id="detail-badge">-17%</span>
+            </div>
+
+            <div class="rating" aria-label="Valoración 4.8 de 5">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span><strong>4.8</strong> (128 reseñas)</span>
+            </div>
+
+            <p class="product-description" id="detail-description">
+              Diseñada para atletas que buscan velocidad y respuesta. La Air Zoom Velocity combina una unidad Zoom reactiva con un upper transpirable y ligero que se adapta al pie. Su suela de tracción multidireccional te da estabilidad en cada zancada, dentro o fuera de la pista.
+            </p>
+
+            <div class="option-block">
+              <div class="option-label">
+                <span>Color</span>
+                <span class="value" id="selected-color-label">Rojo / Negro</span>
+              </div>
+              <div class="option-values" id="color-options">
+                <button type="button" class="color-option c-red selected" data-color="Rojo / Negro" aria-label="Color rojo y negro" aria-pressed="true"></button>
+                <button type="button" class="color-option c-black" data-color="Negro total" aria-label="Color negro" aria-pressed="false"></button>
+                <button type="button" class="color-option c-white" data-color="Blanco" aria-label="Color blanco" aria-pressed="false"></button>
+                <button type="button" class="color-option c-gray" data-color="Gris" aria-label="Color gris" aria-pressed="false"></button>
+              </div>
+            </div>
+
+            <div class="option-block">
+              <div class="option-label">
+                <span>Talla (EU)</span>
+                <span class="value" id="selected-size-label">Selecciona una talla</span>
+              </div>
+              <div class="option-values" id="size-options">
+                <button type="button" class="size-option" data-size="40">40</button>
+                <button type="button" class="size-option" data-size="41">41</button>
+                <button type="button" class="size-option selected" data-size="42">42</button>
+                <button type="button" class="size-option" data-size="43">43</button>
+                <button type="button" class="size-option" data-size="44">44</button>
+                <button type="button" class="size-option" data-size="45" disabled>45</button>
+              </div>
+            </div>
+
+            <div class="qty-row">
+              <div class="qty-control" aria-label="Selector de cantidad">
+                <button type="button" class="qty-btn" id="qty-decrease" aria-label="Disminuir cantidad">−</button>
+                <span class="qty-value" id="qty-value" aria-live="polite">1</span>
+                <button type="button" class="qty-btn" id="qty-increase" aria-label="Aumentar cantidad">+</button>
+              </div>
+              <button type="button" class="btn btn-primary" id="add-to-cart-detail">
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">shopping_bag</span>
+                Añadir a la cesta
+              </button>
+              <button type="button" class="icon-btn wish-btn-static" id="detail-wish" aria-label="Guardar en favoritos" aria-pressed="false" style="border:1px solid #d6d9df; width:50px; height:50px; border-radius:4px;">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <div class="detail-perks">
+              <div class="perk">
+                <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+                <span><strong>Envío gratis</strong> en pedidos superiores a 50 €.</span>
+              </div>
+              <div class="perk">
+                <span class="material-symbols-outlined" aria-hidden="true">assignment_return</span>
+                <span><strong>Devolución gratuita</strong> durante 30 días.</span>
+              </div>
+            </div>
+
+            <div class="accordions" id="product-accordions">
+              <div class="accordion-item">
+                <button class="accordion-trigger" aria-expanded="true" aria-controls="acc-desc" id="acc-desc-btn">
+                  Descripción del producto
+                  <span class="material-symbols-outlined accordion-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div class="accordion-content" id="acc-desc" role="region" aria-labelledby="acc-desc-btn" style="max-height: 300px;">
+                  <div class="accordion-content-inner">
+                    <p>La Air Zoom Velocity está creada para el movimiento constante. Su espuma ligera y la unidad Zoom en el antepié ofrecen una sensación de impulso en cada paso. El upper de malla técnica mejora la ventilación y reduce el peso.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-mat" id="acc-mat-btn">
+                  Materiales y cuidados
+                  <span class="material-symbols-outlined accordion-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div class="accordion-content" id="acc-mat" role="region" aria-labelledby="acc-mat-btn">
+                  <div class="accordion-content-inner">
+                    <ul>
+                      <li>Upper: malla técnica transpirable con refuerzos sintéticos.</li>
+                      <li>Entresuela: espuma ligera con unidad Zoom Air.</li>
+                      <li>Suela: goma de alta tracción.</li>
+                      <li>Cuidado: limpiar con paño húmedo y jabón neutro. No lavar en lavadora.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger" aria-expanded="false" aria-controls="acc-ship" id="acc-ship-btn">
+                  Envíos y devoluciones
+                  <span class="material-symbols-outlined accordion-icon" aria-hidden="true">expand_more</span>
+                </button>
+                <div class="accordion-content" id="acc-ship" role="region" aria-labelledby="acc-ship-btn">
+                  <div class="accordion-content-inner">
+                    <ul>
+                      <li>Envío estándar gratuito en pedidos superiores a 50 €.</li>
+                      <li>Entrega estimada: 24/48 horas laborables.</li>
+                      <li>Devoluciones gratuitas dentro de los 30 días naturales.</li>
+                      <li>Producto original con garantía oficial del fabricante.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELACIONADOS -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">También te puede interesar</span>
+            <h2 class="section-title section-title-sm">Productos relacionados</h2>
+          </div>
+          <a class="section-link" href="catalogo.html">Ver catálogo</a>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-media">
+              <a href="detalle.html?product=2"><img src="images/product-2.jpg" alt="SuperRep Pro" loading="lazy"></a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Zapatillas Training</p>
+              <h3 class="product-name"><a href="detalle.html?product=2">SuperRep Pro</a></h3>
+              <div class="product-bottom">
+                <span class="product-price">129,99 €</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="2" data-name="SuperRep Pro" data-price="129.99" data-image="images/product-2.jpg" data-category="Zapatillas Training">Añadir a la cesta</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-media">
+              <a href="detalle.html?product=3"><img src="images/product-3.jpg" alt="Air Max Pulse" loading="lazy"></a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Zapatillas Lifestyle</p>
+              <h3 class="product-name"><a href="detalle.html?product=3">Air Max Pulse</a></h3>
+              <div class="product-bottom">
+                <span class="product-price">159,99 €</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="3" data-name="Air Max Pulse" data-price="159.99" data-image="images/product-3.jpg" data-category="Zapatillas Lifestyle">Añadir a la cesta</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-media">
+              <a href="detalle.html?product=6"><img src="images/product-7.jpg" alt="Tech Hoodie Essential" loading="lazy"></a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Ropa Deportiva</p>
+              <h3 class="product-name"><a href="detalle.html?product=6">Tech Hoodie Essential</a></h3>
+              <div class="product-bottom">
+                <span class="product-price">79,99 €</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="6" data-name="Tech Hoodie Essential" data-price="79.99" data-image="images/product-7.jpg" data-category="Ropa Deportiva">Añadir a la cesta</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-media">
+              <a href="detalle.html?product=4"><img src="images/product-5.jpg" alt="Air Force Street" loading="lazy"></a>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Zapatillas Lifestyle</p>
+              <h3 class="product-name"><a href="detalle.html?product=4">Air Force Street</a></h3>
+              <div class="product-bottom">
+                <span class="product-price">119,99 €</span>
+              </div>
+            </div>
+            <div class="product-actions">
+              <button class="btn-cart add-to-cart" data-id="4" data-name="Air Force Street" data-price="119.99" data-image="images/product-5.jpg" data-category="Zapatillas Lifestyle">Añadir a la cesta</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="Aktion" class="brand-logo">
+          <p>Tienda de artículos deportivos Aktion. Rendimiento, innovación y estilo para llevar tu juego al siguiente nivel.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tienda</h3>
+          <ul class="footer-links">
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="catalogo.html?category=zapatillas">Zapatillas</a></li>
+            <li><a href="catalogo.html?category=ropa">Ropa</a></li>
+            <li><a href="oferta.html">Ofertas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul class="footer-links">
+            <li><a href="cesta.html">Tu cesta</a></li>
+            <li><a href="#">Envíos y entregas</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Recibe lanzamientos exclusivos, ofertas y novedades antes que nadie.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+            <input type="email" id="newsletter-email" placeholder="tu@email.com" autocomplete="email">
+            <button type="submit" class="btn">Suscribirse</button>
+          </form>
+          <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 AKTION. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
+
+

@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tu cesta de compra en AKTION. Revisa tus productos y finaliza tu pedido.">
+  <title>AKTION | Cesta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Aktion inicio">
+        <img src="images/logo.svg" alt="Aktion" class="brand-logo">
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li><a class="nav-link" href="oferta.html">Ofertas</a></li>
+          <li><a class="nav-link" href="detalle.html">Producto</a></li>
+          <li><a class="nav-link active" aria-current="page" href="cesta.html">Cesta</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search" role="search">
+          <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          <input type="text" id="global-search" placeholder="Buscar producto..." aria-label="Buscar producto">
+        </div>
+        <a class="header-icon" href="catalogo.html" aria-label="Ver favoritos">
+          <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+        </a>
+        <a class="header-icon" href="cesta.html" aria-label="Ir a la cesta">
+          <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <nav class="breadcrumb" aria-label="Migas de pan">
+            <a href="index.html">Inicio</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span class="current" aria-current="page">Cesta</span>
+          </nav>
+          <h1 class="page-title">Tu cesta</h1>
+          <p class="page-subtitle">Revisa tus productos antes de finalizar la compra. Puedes modificar cantidades o eliminar artículos.</p>
+        </div>
+        <div class="page-hero-meta">
+          <span class="count" id="cart-items-count">0</span>
+          artículos en la cesta
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="free-shipping-bar" id="shipping-bar">
+          <p id="shipping-message">Añade productos para conseguir <strong>envío gratis</strong>.</p>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="shipping-progress"></div>
+          </div>
+        </div>
+
+        <div class="cart-layout">
+          <div class="cart-box">
+            <h2 class="cart-box-title">Productos</h2>
+            <div id="cart-items">
+              <!-- Renderizado por JS -->
+            </div>
+            <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid #eceef2;">
+              <a class="section-link" href="catalogo.html">← Seguir comprando</a>
+            </div>
+          </div>
+
+          <aside class="summary-box" aria-label="Resumen del pedido">
+            <h2 class="cart-box-title">Resumen del pedido</h2>
+
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="summary-subtotal">0,00 €</span>
+            </div>
+            <div class="summary-row">
+              <span>Envío</span>
+              <span id="summary-shipping">0,00 €</span>
+            </div>
+            <div class="summary-row">
+              <span>IVA (21% incl.)</span>
+              <span id="summary-tax">0,00 €</span>
+            </div>
+            <div class="summary-row">
+              <span>Descuento</span>
+              <span id="summary-discount">-0,00 €</span>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="summary-total">0,00 €</span>
+            </div>
+
+            <div class="promo-row">
+              <label class="sr-only" for="promo-input">Código promocional</label>
+              <input type="text" id="promo-input" placeholder="Código promo">
+              <button type="button" class="btn btn-outline btn-sm" id="apply-promo">Aplicar</button>
+            </div>
+            <p class="promo-msg" id="promo-msg" aria-live="polite"></p>
+
+            <button type="button" class="btn btn-primary btn-block" id="checkout-btn">Finalizar compra</button>
+
+            <p class="summary-note">Los impuestos están incluidos. El envío se calcula según el importe del pedido. Prueba el código <strong>PROMO20</strong> o <strong>AKTION10</strong>.</p>
+
+            <p class="secure-note">
+              <span class="material-symbols-outlined" aria-hidden="true">lock</span>
+              Pago seguro y encriptado
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="Aktion" class="brand-logo">
+          <p>Tienda de artículos deportivos Aktion. Rendimiento, innovación y estilo para llevar tu juego al siguiente nivel.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Tienda</h3>
+          <ul class="footer-links">
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="catalogo.html?category=zapatillas">Zapatillas</a></li>
+            <li><a href="catalogo.html?category=ropa">Ropa</a></li>
+            <li><a href="oferta.html">Ofertas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul class="footer-links">
+            <li><a href="cesta.html">Tu cesta</a></li>
+            <li><a href="#">Envíos y entregas</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h3>Newsletter</h3>
+          <p>Recibe lanzamientos exclusivos, ofertas y novedades antes que nadie.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+            <input type="email" id="newsletter-email" placeholder="tu@email.com" autocomplete="email">
+            <button type="submit" class="btn">Suscribirse</button>
+          </form>
+          <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 AKTION. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
+
+
