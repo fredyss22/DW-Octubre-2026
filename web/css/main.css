@@ -424,7 +424,7 @@ main {
 .titulo-inicio {
     margin-top: 0;
     margin-bottom: 15px;
-    font-size: 20px;
+    font-size: 17px;
     color: var(--color-texto);
     text-align: center;
 }
@@ -1483,9 +1483,10 @@ main {
     margin-bottom: 30px;
 }
 
+.carrito__titulo,
 .registro__titulo {
-    font-size: 30px;
-    margin-bottom: 10px;
+    font-size: 1.25rem;
+    margin-bottom: .625rem;
 }
 
 /* formulario */
@@ -1556,12 +1557,6 @@ main {
     color: var(--color-texto);
     padding: 20px;
 
-}
-
-.carrito__titulo {
-    font-size: 28px;
-    margin-bottom: 5px;
-    text-align: center;
 }
 
 .carrito__contenido {
