@@ -687,6 +687,7 @@ main {
     margin-top: auto;
     gap: 12px;
     padding: 15px;
+    justify-content: flex-end;
 }
 
 .tarjeta-juego__precio-original {
@@ -706,6 +707,7 @@ main {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    margin-right: auto;
 
 }
 
@@ -794,10 +796,6 @@ main {
     transition: opacity .5s, visibility .3s;
 
 }
-
-/* .efectoGrande.estaActivo {
-    display: flex;
-} */
 
 .efectoGrande.estaActivo {
     opacity: 1;
