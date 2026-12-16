@@ -830,9 +830,6 @@ main {
     transition: transform .2s ease;
 }
 
-
-
-
 /*Categoría*/
 
 .pagina-categoria .contenedor-busqueda {
@@ -858,7 +855,6 @@ main {
     border-radius: 2px;
 
 }
-
 
 /*Estructura ordenar*/
 
@@ -1475,7 +1471,10 @@ main {
 .registro {
     background: var(--color-body);
     color: var(--color-texto);
-    padding: 40px 20px;
+    padding: 20px 20px 40px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
 }
 
 .registro__inicio {
@@ -1527,6 +1526,29 @@ main {
     color: var(--color-texto);
     font-size: 13px;
 
+}
+
+.registro__fondo {
+    position: absolute;
+    top: -10%;
+    left: -2%;
+    width: 120%;
+    height: 120%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: .10;
+    pointer-events: none;
+    transition: transform .2s ease-out;
+
+}
+
+.registro__frente {
+    position: absolute;
+    top: 40px;
+    left: 5%;
+    opacity: .25;
+    z-index: -1;
+    pointer-events: none;
 }
 
 /* enlace */
