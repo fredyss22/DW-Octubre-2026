@@ -1532,7 +1532,7 @@ main {
     position: absolute;
     top: -10%;
     left: -2%;
-    width: 120%;
+    width: 110%;
     height: 120%;
     object-fit: cover;
     z-index: -1;
@@ -1544,8 +1544,10 @@ main {
 
 .registro__frente {
     position: absolute;
-    top: 40px;
-    left: 5%;
+    width: 90%;
+    height: 90%;
+    top: 7%;
+    left: 0.5%;
     opacity: .25;
     z-index: -1;
     pointer-events: none;
