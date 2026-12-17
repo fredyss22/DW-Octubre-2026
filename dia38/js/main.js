@@ -1,33 +1,32 @@
-const navLinks = document.querySelectorAll('nav a');
-const contentDiv = document.querySelector('main');
-let currentPage = "home.html"
+const navButton = document.querySelectorAll('nav button');
+const contentDiv = document.querySelector('.pagina');
 
-navLinks.forEach(link => {
-    link.addEventListener('click', function(event) {
-        event.preventDefault();
-        currentPage = this.getAttribute('href');
+navButton.forEach(link => {
+
+    link.addEventListener('click', function (event) {
+
+        let currentPage = this.getAttribute('data-page');
         loadPage(currentPage);
     });
 });
 
 function loadPage(page) {
-    contentDiv.classList.add('loading');
+    contentDiv.classList.remove('fade-in');
     contentDiv.innerHTML = '';
-    setTimeout(() => {
-        contentDiv.classList.remove('loading');
-        fetch(page)
-            .then(response => response.text())
-            .then(data => {
-                contentDiv.innerHTML = data;
-                currentPage = page;
-            })
-            .catch(error => console.error('Error loading page:', error));
 
-    }, 1500);
+    fetch(page)
+        .then(response => {
+            if (!response.ok) {
+
+                throw new Error("No se encuentra" + page);
+            }
+            return response.text();
+        })
+        .then(data => {
+
+            contentDiv.innerHTML = data;
+            contentDiv.classList.add('fade-in');
+        })
+
+        .catch(error => console.error('Error loading page:', error));
 }
-
-// Load the initial page
-contentDiv.classList.add('loading');
-setTimeout(() => {
-    loadPage(currentPage);
-}, 1500);
