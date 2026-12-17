@@ -33,7 +33,7 @@ nav ul {
 }
 
 nav button {
-    color: #C7D5E0;
+    color: #4f330c;
     text-decoration: none;
     display: block;
     padding: 10px 14px;
@@ -42,8 +42,8 @@ nav button {
 }
 
 nav button:hover {
-    color: #deeef7;
-    background-color: #767776;
+    color: #282509;
+    background-color: #e3d50f;
 }
 
 
