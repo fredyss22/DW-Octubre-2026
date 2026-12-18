@@ -1802,7 +1802,7 @@ main {
 }
 
 /* Tablets */
-@media screen and (max-width: 64rem) {
+@media screen and (max-width: 1024px) {
 
     .header-inicio__superior,
     .header-inicio__inferior {
@@ -1870,7 +1870,7 @@ main {
 }
 
 /* móvil */
-@media screen and (max-width: 37.5rem) {
+@media screen and (max-width: 600px) {
 
     .header-inicio {
         padding: .625rem .3125rem;
@@ -1989,6 +1989,17 @@ main {
 
     .oferta-gratis__lista {
         grid-template-columns: 1fr;
+    }
+
+    .exhibicion-juego__contenido {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        margin: 1rem 0 0;
+        padding: 0;
+    }
+
+    .exhibicion-juego__miniaturas {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
 
