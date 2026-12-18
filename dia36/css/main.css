@@ -13,12 +13,12 @@ body {
 
 header {
     background-color: black;
-    padding: 20px 40px;
+    padding: 1.25rem 40px;
     color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 1.25rem;
 }
 
 nav ul {
@@ -27,15 +27,15 @@ nav ul {
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: .5rem;
 }
 
 nav button {
     color: #C7D5E0;
     text-decoration: none;
     display: block;
-    padding: 10px 14px;
-    border-radius: 6px;
+    padding: .625rem .875rem;
+    border-radius: .375rem;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -56,13 +56,13 @@ nav button:hover {
 .galeria {
     width: 90%;
     max-width: 1000px;
-    margin: 20px auto;
+    margin: 1.25rem auto;
     flex: 1;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-content: center;
-    gap: 20px;
+    gap: 1.25rem;
 
 }
 
@@ -75,14 +75,14 @@ nav button:hover {
 }
 
 .pagina-dia36 button:focus {
-    outline: 3px solid #2673b8;
-    outline-offset: 3px;
+    outline: .1875rem solid #2673b8;
+    outline-offset: .1875rem;
 }
 
 footer {
     background: #eee;
     margin-top: 30px;
-    padding: 15px;
+    padding: .9375rem;
 }
 
 main {
@@ -107,7 +107,7 @@ main img {
     max-width: 600px;
     height: 350px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: .625rem;
 }
 
 nav button {

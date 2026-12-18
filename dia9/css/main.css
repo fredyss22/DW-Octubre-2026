@@ -18,7 +18,7 @@
     width: 50vw;
     height: 50vh;
     background-color: blueviolet;
-    border: 2px solid #4e094b;
+    border: .125rem solid #4e094b;
 }
 
 /*1-2*/
@@ -26,7 +26,7 @@
     width: 50vh;
     height: 50vw;
     background-color: rgb(15, 111, 150);
-    border: 2px solid rgb(6, 65, 88);
+    border: .125rem solid rgb(6, 65, 88);
 }
 
 /*1-3*/
@@ -34,9 +34,9 @@
 .cuadro3__vw {
     width: 20em;
     height: 20em;
-    font-size: 16px;
+    font-size: 1rem;
     background-color: #244885;
-    border: 2px solid #081935;
+    border: .125rem solid #081935;
 }
 
 
@@ -44,7 +44,7 @@
 .cuadro__color {
     width: 100%;
     min-height: 220px;
-    border: 2px solid #5e5d5d;
+    border: .125rem solid #5e5d5d;
     background-color: red;
     color: rgb(219, 149, 58);
 }
@@ -93,13 +93,13 @@
 .ejercicio__tres {
     width: 100%;
     max-width: 900px;
-    border: 2px solid #11b81f;
+    border: .125rem solid #11b81f;
 }
 
 .ejercicio__tarjeta {
     display: flex;
     flex-direction: column;
-    border: 2px solid #081935;
+    border: .125rem solid #081935;
     background-color: #5e5d5d;
 }
 
@@ -131,27 +131,27 @@
     width: 100%;
     font-size: clamp(1rem, 4vw, 3rem);
     background-color: #8fb9e9;
-    border: 2px, solid #15072e;
+    border: .125rem, solid #15072e;
 }
 
 /*3-3*/
 .caja__minimo {
     width: min(700px, 90%);
     background-color: #c0bd06;
-    border: 2px solid #030303;
+    border: .125rem solid #030303;
 }
 
 .caja__maximo {
     width: max(300px, 60%);
     background-color: #068d55;
-    border: 2px solid #0f331b;
+    border: .125rem solid #0f331b;
 }
 
 /*Extra*/
 
 .caja__tarjeta {
     width: min(700px, 100%);
-    border: 2px solid black;
+    border: .125rem solid black;
     background-color: rgb(6, 33, 75);
 }
 

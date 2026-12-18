@@ -47,8 +47,8 @@
 /*1-2*/
 
 .caja__cambio-medida {
-    width: 20px;
-    font-size: 20px;
+    width: 1.25rem;
+    font-size: 1.25rem;
     background-color: blueviolet;
 }
 
@@ -60,12 +60,12 @@
 
 .caja_nivel1-1-2 .caja__valor {
     width: 50vw;
-    padding: calc(2rem + 5px);
+    padding: calc(2rem + .3125rem);
     background-color: cadetblue;
 }
 
 .caja_nivel1-1-2 .caja__calculo h1 {
-    font-size: calc(2vw + 10px);
+    font-size: calc(2vw + .625rem);
 }
 
 /* Pagina nivel 2*/

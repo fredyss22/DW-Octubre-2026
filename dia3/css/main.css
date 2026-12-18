@@ -6,7 +6,7 @@
     box-sizing: border-box;
 }
 
- .padre {
+.padre {
     width: 100px;
     height: 100px;
     background-color: rgb(78, 78, 210);
@@ -20,7 +20,7 @@
 
 .padre2 {
     padding: 50px;
-    border: 2px solid black;
+    border: .125rem solid black;
 }
 
 .hijo2 {
@@ -30,21 +30,21 @@
 
 .padre2-2 {
     padding: 50px;
-    border: 2px dashed rgb(217, 145, 12);
+    border: .125rem dashed rgb(217, 145, 12);
 }
 
 .hijo2-2 {
     margin: 50px;
     border: 50px double rgb(20, 88, 124);
-} 
+}
 
 .padre3 {
     width: 250px;
     height: 250px;
     background-color: rgb(139, 43, 171);
     display: flex;
-    justify-content: center; 
-    align-items: center;   
+    justify-content: center;
+    align-items: center;
 
 }
 

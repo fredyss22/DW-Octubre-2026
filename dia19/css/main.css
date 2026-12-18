@@ -10,11 +10,11 @@
 
 header {
     background-color: black;
-    padding: 20px 40px;
+    padding: 1.25rem 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 1.25rem;
 }
 
 nav ul {
@@ -23,16 +23,16 @@ nav ul {
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: .5rem;
 }
 
 nav a {
     color: #C7D5E0;
     text-decoration: none;
-    padding: 10px;
+    padding: .625rem;
     display: block;
-    padding: 10px 14px;
-    border-radius: 6px;
+    padding: .625rem .875rem;
+    border-radius: .375rem;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -48,8 +48,8 @@ nav a:hover {
 }
 
 .pagina-dia11 a:focus {
-    outline: 3px solid #2673b8;
-    outline-offset: 3px;
+    outline: .1875rem solid #2673b8;
+    outline-offset: .1875rem;
 }
 
 /*Nivel 1*/
@@ -259,8 +259,8 @@ nav a:hover {
 .contenedorn3 {
     width: 300px;
     height: 100px;
-    margin: 20px auto;
-    border: 2px solid black;
+    margin: 1.25rem auto;
+    border: .125rem solid black;
 }
 
 .scrolln3 {
@@ -316,7 +316,7 @@ nav a:hover {
 .beziercontenedor {
     width: 500px;
     height: 100px;
-    border: 2px solid black;
+    border: .125rem solid black;
     margin: 30px auto;
     position: relative;
 }

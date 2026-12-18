@@ -9,10 +9,10 @@
 div {
 
     border: 1px solid black;
-    margin: 10px;
-    padding: 10px;
-    border-radius: 5px;
-    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    margin: .625rem;
+    padding: .625rem;
+    border-radius: .3125rem;
+    box-shadow: .125rem .125rem .3125rem rgba(0, 0, 0, 0.1);
 
 }
 
@@ -45,8 +45,8 @@ table {
 th,
 td {
 
-    border: 3px solid blue;
-    padding: 8px;
+    border: .1875rem solid blue;
+    padding: .5rem;
     text-align: left;
 
 }

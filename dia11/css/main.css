@@ -10,11 +10,11 @@
 
 header {
     background-color: black;
-    padding: 20px 40px;
+    padding: 1.25rem 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 1.25rem;
 }
 
 nav ul {
@@ -23,16 +23,16 @@ nav ul {
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: .5rem;
 }
 
 nav a {
     color: #C7D5E0;
     text-decoration: none;
-    padding: 10px;
+    padding: .625rem;
     display: block;
-    padding: 10px 14px;
-    border-radius: 6px;
+    padding: .625rem .875rem;
+    border-radius: .375rem;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -53,16 +53,16 @@ nav a:hover {
 .pagina-dia11 section,
 .pagina-dia11 article,
 .pagina-dia11 footer {
-    padding: 20px;
+    padding: 1.25rem;
 }
 
 .pagina-dia11 main {
     max-width: 1000px;
-    margin: 20px auto;
+    margin: 1.25rem auto;
 }
 
 .pagina-dia11 figure {
-    margin: 20px 0;
+    margin: 1.25rem 0;
 }
 
 .pagina-dia11 figure img {
@@ -70,24 +70,24 @@ nav a:hover {
     width: 100%;
     max-width: 650px;
     height: auto;
-    border-radius: 8px;
+    border-radius: .5rem;
 }
 
 .pagina-dia11 figcaption {
-    margin-top: 8px;
+    margin-top: .5rem;
     color: #555;
 }
 
 .pagina-dia11 aside {
     background: #f1f1f1;
-    border-radius: 8px;
-    margin-top: 20px;
+    border-radius: .5rem;
+    margin-top: 1.25rem;
 }
 
 .pagina-dia11 blockquote {
-    margin: 20px 0;
-    padding: 12px 18px;
-    border-left: 4px solid #777;
+    margin: 1.25rem 0;
+    padding: .75rem 1.125rem;
+    border-left: .25rem solid #777;
     background: #f5f5f5;
 }
 
@@ -102,6 +102,6 @@ nav a:hover {
 }
 
 .pagina-dia11 a:focus {
-    outline: 3px solid #2673b8;
-    outline-offset: 3px;
+    outline: .1875rem solid #2673b8;
+    outline-offset: .1875rem;
 }

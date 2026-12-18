@@ -30,13 +30,13 @@ img {
     justify-content: space-between;
     align-items: center;
     padding: 30px;
-    font-size: 20px;
+    font-size: 1.25rem;
 }
 
 .logotipo {
     display: inline-block;
     width: auto;
-    height:20px;
+    height: 1.25rem;
 }
 
 .logotipo img {
@@ -67,13 +67,13 @@ img {
 }
 
 .texto-principal {
-    font-size: 12px;
+    font-size: .75rem;
     font-weight: bold;
-    margin-bottom: 20px;
+    margin-bottom: 1.25rem;
 }
 
 .texto-principal p {
-    font-size: 20px;
+    font-size: 1.25rem;
     color: gray;
     margin-bottom: 30px;
 
@@ -82,8 +82,8 @@ img {
 .boton-caja {
     display: inline-block;
     background-color: white;
-    padding: 12px 24px;
-    font-size: 15px;
+    padding: .75rem 24px;
+    font-size: .9375rem;
     font-weight: bold;
 
 }
@@ -105,14 +105,14 @@ img {
 }
 
 .introduccion h2 {
-    font-size: 20px;
+    font-size: 1.25rem;
     margin-bottom: 30px;
 }
 
 .columnas-intro {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 4px;
+    gap: .25rem;
     color: grey;
 }
 
@@ -143,14 +143,14 @@ img {
 .tarjeta-servicio h3 {
     font-size: 30px;
     font-weight: bold;
-    margin-bottom: 12px;
+    margin-bottom: .75rem;
     color: black;
 }
 
 .tarjeta-servicio {
-    font-size: 15px;
+    font-size: .9375rem;
     color: gray;
-    margin-bottom: 15px;
+    margin-bottom: .9375rem;
 }
 
 .imagen-mini-servicio {
@@ -183,15 +183,15 @@ img {
 .footer-pagina {
     max-width: 920px;
     margin: 0 auto;
-    padding: 50px 20px 70px;
+    padding: 50px 1.25rem 70px;
     border-top: 1px solid white;
     display: grid;
     grid-template-columns: 1.2fr 1fr 1.2fr;
     gap: 40px;
-    font-size: 5px;
+    font-size: .3125rem;
     color: gray;
 }
 
-.columna-footer{
-    font-size: 10px;
+.columna-footer {
+    font-size: .625rem;
 }

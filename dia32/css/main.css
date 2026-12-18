@@ -1,27 +1,28 @@
-.parrafo, .parrafo1{
+.parrafo,
+.parrafo1 {
 
-    background-color:black;
+    background-color: black;
     color: white;
     transition: background-color 0.5s ease, color 0.5s ease;
 }
 
-.cuadro{
+.cuadro {
 
     width: 80vw;
     height: 80vw;
     background-color: rgb(92, 63, 115);
-    border:2px solid black;
+    border: .125rem solid black;
     transition: all 0.5s ease;
 
 }
 
 
-.cuadro3{
+.cuadro3 {
 
     width: 100px;
     height: 100px;
-    background: linear-gradient(45deg, red 50%, blue 50% );
-    border:2px solid black;
+    background: linear-gradient(45deg, red 50%, blue 50%);
+    border: .125rem solid black;
     transition: transform 0.5s ease;
 
 }
