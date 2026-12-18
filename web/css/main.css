@@ -219,8 +219,8 @@ main {
 
 .solo-lectores {
     position: absolute;
-    width: 1px;
-    height: 1px;
+    width: .0625rem;
+    height: .0625rem;
     padding: 0;
     margin: -0.0625rem;
     overflow: hidden;
@@ -421,7 +421,7 @@ main {
     background-color: var(--color-superficie);
     border: .0625rem solid var(--color-bordes);
     padding: 1.25rem;
-    margin: 30px 0 0
+    margin: 1.875rem 0 0
 }
 
 .titulo-inicio {
@@ -440,7 +440,7 @@ main {
     display: grid;
     grid-template-columns: minmax(0, 13fr) minmax(0, 7fr);
     gap: 1.25rem;
-    margin: 40px 0 0;
+    margin: 2.5rem 0 0;
     padding: .625rem;
     align-items: start;
 }
@@ -820,7 +820,7 @@ main {
     max-width: 56.25rem;
     max-height: 70vh;
     object-fit: contain;
-    box-shadow: 0 0 48px 0 var(--color-fondotexto);
+    box-shadow: 0 0 3rem 0 var(--color-fondotexto);
 }
 
 .lightbox .cerrar {
@@ -828,7 +828,7 @@ main {
     background: var(--color-transparente);
     border: none;
     color: var(--color-texto);
-    font-size: 32px;
+    font-size: 2rem;
     cursor: pointer;
     transition: transform .2s ease;
 }
@@ -852,7 +852,7 @@ main {
     gap: 1.25rem;
     width: 100%;
     padding: .9375rem;
-    margin: 30px 0 1.25rem;
+    margin: 1.875rem 0 1.25rem;
     background-color: var(--color-superficie);
     border: .0625rem solid var(--color-bordes);
     border-radius: .125rem;
@@ -925,7 +925,7 @@ main {
     display: grid;
     grid-template-columns: 13.75rem minmax(0, 1fr);
     gap: 1.25rem;
-    margin: 0 auto 25px;
+    margin: 0 auto 1.5625rem;
 
 }
 
@@ -970,7 +970,7 @@ main {
 
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    gap: 1.5625rem;
 
 }
 
@@ -1976,11 +1976,11 @@ main {
     }
 
     h1 {
-        font-size: 25.6px;
+        font-size: 1.6rem;
     }
 
     h2 {
-        font-size: 20.8px;
+        font-size: 1.3rem;
     }
 
     .oferta-categorias__lista {
