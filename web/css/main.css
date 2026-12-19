@@ -327,7 +327,7 @@ main {
     margin: 0 0 1.125rem;
 }
 
-.redes-sociales img {
+.redes-sociales svg {
     display: block;
     width: 1.5625rem;
     height: 1.5625rem;
@@ -337,7 +337,8 @@ main {
     border: .0625rem solid var(--color-bordes);
     border-radius: .125rem;
     transition: transform 0.3s ease;
-    margin: .75rem 0 0
+    margin: .75rem 0 0;
+    fill: var(--color-texto);
 }
 
 .pie-pagina__descripcion {
@@ -353,10 +354,11 @@ main {
     gap: .75rem;
 }
 
-.redes-sociales a:hover img {
+.redes-sociales a:hover svg {
     background-color: var(--color-verderesalto);
     border: .0625rem solid var(--color-superficie);
     transform: translateY(-0.1875rem);
+    fill: var(--color-fondotexto);
 }
 
 .pie-pagina__columna {
@@ -644,6 +646,7 @@ main {
     width: 100%;
     aspect-ratio: 16/9;
     display: block;
+    object-fit: cover;
 
 }
 
@@ -1541,7 +1544,7 @@ main {
     height: 120%;
     object-fit: cover;
     z-index: -1;
-    opacity: .10;
+    opacity: .05;
     pointer-events: none;
     transition: transform .2s ease-out;
 
@@ -1553,7 +1556,7 @@ main {
     height: 90%;
     top: 7%;
     left: 0.5%;
-    opacity: .25;
+    opacity: .10;
     z-index: -1;
     pointer-events: none;
     transition: transform .3s ease-out;
