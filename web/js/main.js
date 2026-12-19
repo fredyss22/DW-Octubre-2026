@@ -137,6 +137,8 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
             boton.type = "button";
             boton.ariaLabel = `Ver imagen ${indice + 1}`;
+            boton.title = `Ver imagen ${indice + 1}`;
+
             boton.innerHTML = `<img src="${ruta}" alt="${juego.nombre} - Imagen ${indice + 1}">`;
 
             boton.addEventListener("click", () => {
@@ -205,6 +207,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
         punto.type = "button";
         punto.className = "indicador";
         punto.ariaLabel = `Ver ${juego.nombre}`;
+        punto.title = `Ver ${juego.nombre}`;
 
         punto.addEventListener("click", () => {
 
