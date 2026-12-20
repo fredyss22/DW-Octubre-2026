@@ -10,10 +10,11 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_ES">
     <meta property="og:site_name" content="Nexusstore">
-    <meta property="og:locale" content="es_ES">
-    <meta property="og:site_name" content="Nexusstore">
     <link rel="icon" type="image/svg+xml" href="images/gamepad.svg">
     <meta property="og:image" content="images/logo.png">
+    <link rel="preload" as="image" href="images/juegos/boltgun2-poster.webp" media="(min-width: 601px)"
+        fetchpriority="high">
+
     <link rel="stylesheet" href="css/main.css">
     <script src='js/main.js' defer></script>
     <title>Nexusstore Catálogo</title>
@@ -25,28 +26,26 @@
             <!-- menú superior izquierda -->
             <div class="header-inicio__superior">
                 <div class="header-inicio__izquierda">
-                    <a href="index.html" class="header-inicio__logo title=" Ir al inicio"><img src="images/logo.png"
-                            alt="Logo de la página">
+                    <a href="index.html" class="header-inicio__logo" title="Ir al inicio"><img
+                            src="images/logo-optimizado.webp" width="480" height="85" alt="Logo de la página">
                     </a>
 
                     <nav class="navegacion">
                         <ul class="navegacion__lista">
-                            <li><a href="index.html" class="navegacion__enlace" title="Página inicio"
-                                    aria-label="Ir a página de inicio">TIENDA</a></li>
-                            <li><a href="categorias.html" class="navegacion__enlace activo" title="Página categorías"
-                                    aria-label="Ir a página de categorías ">CATÁLOGO</a></li>
+                            <li><a href="index.html" class="navegacion__enlace" title="Página inicio">TIENDA</a></li>
+                            <li><a href="categorias.html" class="navegacion__enlace activo"
+                                    title="Página categorías">CATÁLOGO</a></li>
                             <li><a href="detalle.html" class="navegacion__enlace " title="Página recomendaciones"
-                                    aria-label="Ir a la página de recomendaciones">RESEÑA</a></li>
-                            <li><a href="ofertas.html" class="navegacion__enlace" title="Página ofertas"
-                                    aria-label="Ir a la página de ofertas">OFERTAS</a></li>
-                            <li><a href="registro.html" class="navegacion__enlace" title="Registro"
-                                    aria-label="Ir a página de registro">REGISTRO</a></li>
+                                    la>RESEÑA</a></li>
+                            <li><a href="ofertas.html" class="navegacion__enlace" title="Página ofertas" la>OFERTAS</a>
+                            </li>
+                            <li><a href="registro.html" class="navegacion__enlace" title="Registro">REGISTRO</a></li>
                         </ul>
                     </nav>
                 </div>
                 <div class="usuario">
                     <button class="usuario__boton" title="Menú de usuario" type="button" aria-expanded="false"> <img
-                            src="images/user.webp" alt="foto de perfil">
+                            src="images/user-optimizado.webp" width="128" height="127" alt="foto de perfil">
                         <span>User123</span>
                         <span class="usuario__flecha">☰</span>
                     </button>
@@ -155,8 +154,8 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/can.webp" type="image/webp">
-                            <img src="images/juegos/can.jpg" alt="Can 'Em All">
+                            <source srcset="images/juegos/can-tarjeta.webp" type="image/webp">
+                            <img src="images/juegos/can.jpg" fetchpriority="high" alt="Can 'Em All">
                         </picture>
                         <div class="tarjeta-juego__informacion">
                             <span class="tarjeta-juego__accion">ACCIÓN</span>
@@ -173,7 +172,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/wwe.webp" type="image/webp">
+                            <source srcset="images/juegos/wwe-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/wwe.avif" alt="WWE 2K26">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -191,7 +190,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/bio.webp" type="image/webp">
+                            <source srcset="images/juegos/bio-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/bio.avif" alt="BioShock Infinite: Legacy Edition">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -215,7 +214,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/jason.webp" type="image/webp">
+                            <source srcset="images/juegos/jason-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/jason.jfif" loading="lazy" alt="Dead by Daylight: Jason">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -233,7 +232,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/jurassic.webp" type="image/webp">
+                            <source srcset="images/juegos/jurassic-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/jurassic.jpg" loading="lazy" alt="Jurassic World Evolution 3">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -257,7 +256,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/cup.webp" type="image/webp">
+                            <source srcset="images/juegos/cup-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/cup.jpg" loading="lazy" alt="Cuphead">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -275,7 +274,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/ensh.webp" type="image/webp">
+                            <source srcset="images/juegos/ensh-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/ensh.jpg" loading="lazy" alt="Enshrouded">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -293,7 +292,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/wewere.webp" type="image/webp">
+                            <source srcset="images/juegos/wewere-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/wewere.jpg" loading="lazy" alt="We Were Here Tomorrow">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -317,7 +316,7 @@
                     <!-- juego1 -->
                     <div class="tarjeta-juego">
                         <picture>
-                            <source srcset="images/juegos/king.webp" type="image/webp">
+                            <source srcset="images/juegos/king-tarjeta.webp" type="image/webp">
                             <img src="images/juegos/king.jpg" loading="lazy" alt="Knights of Honor II: Sovereign">
                         </picture>
                         <div class="tarjeta-juego__informacion">
@@ -350,7 +349,8 @@
             <!-- footer primera columna -->
             <div class="pie-pagina__superior">
                 <div class="pie-pagina__marca">
-                    <img src="images/logo_blanco.png" loading="lazy" alt="Logo de la página">
+                    <img src="images/logo-blanco-optimizado.webp" width="480" height="85" loading="lazy"
+                        alt="Logo de la página">
                     <p class="pie-pagina__descripcion">
                         Tu plataforma de distribución digital de videojuegos de última generación, DLCs y
                         coleccionables.
@@ -420,24 +420,19 @@
                     <h2 class="pie-pagina__titulo">EXPLORAR</h2>
                     <ul class="pie-pagina__lista">
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina lanzamientos">Lanzamientos 2027</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Lanzamientos 2027</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina top vendas">Top ventas globales</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Top ventas globales</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina ofertas">Ofertas de temporada</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Ofertas de temporada</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina de regalos">Tarjetas de regalo</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Tarjetas de regalo</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina juegos gratuitos">Juegos gratuitos</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Juegos gratuitos</a>
                         </li>
                     </ul>
                 </nav>
@@ -445,24 +440,19 @@
                     <h2 class="pie-pagina__titulo">AYUDA Y SOPORTE</h2>
                     <ul class="pie-pagina__lista">
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a centro de ayuda">Centro de ayuda 24/7</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Centro de ayuda 24/7</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina de políticas de reembolsos">Política de reembolsos</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Política de reembolsos</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina estado de servicios">Estado de servicios</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Estado de servicios</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina Activacion">Activación de claves</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Activación de claves</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina contacto">Contacto</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Contacto</a>
                         </li>
                     </ul>
                 </nav>
@@ -470,24 +460,19 @@
                     <h2 class="pie-pagina__titulo">LEGAL Y TÉRMINOS</h2>
                     <ul class="pie-pagina__lista">
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina terminos">Términos del servicio</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Términos del servicio</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina privacidad">Política de privacidad</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Política de privacidad</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina suscripcion">Acuerdo de suscripción</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Acuerdo de suscripción</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir preferencias cookies">Preferencias de cookies</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Preferencias de cookies</a>
                         </li>
                         <li class="pie-pagina__elemento">
-                            <a href="#" class="pie-pagina__enlace" title="Enlace footer"
-                                aria-label="Ir a pagina cumplimiento">Cumplimiento</a>
+                            <a href="#" class="pie-pagina__enlace" title="Enlace footer">Cumplimiento</a>
                         </li>
                     </ul>
                 </nav>
