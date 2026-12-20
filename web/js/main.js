@@ -108,7 +108,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     function animarCarrusel() {
         animacionImagenInd?.cancel();
         animacionImagenInd = imagenPrincipalInd.animate(
-            [{ opacity: .85 }, { opacity: 1 }], { duration: 400, easing: "ease-out" }
+            [{ transform: "translateX(100%)" }, { transform: "translateX(0)" }], { duration: 500, easing: "ease-out" }
         );
     }
 
@@ -212,7 +212,7 @@ if (document.querySelector(".exhibicion-juego__principal")) {
 
     function iniciarCarrusel() {
         clearInterval(temporizadorInd);
-        temporizadorInd = setInterval(siguienteJuegoInd, 4000);
+        temporizadorInd = setInterval(siguienteJuegoInd, 6000);
 
     }
 

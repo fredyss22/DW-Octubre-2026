@@ -528,6 +528,24 @@ main {
     cursor: pointer;
 }
 
+.exhibicion-juego__miniaturas picture {
+    display: block;
+    animation: deslizarMiniaturas .4s ease-in-out;
+}
+
+@keyframes deslizarMiniaturas {
+    from {
+        transform: translate(100%);
+        opacity: .4;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
 .exhibicion-juego__miniaturas img {
 
     width: 100%;
@@ -1086,7 +1104,7 @@ main {
 /*Reseña*/
 
 .contenedor-detalle {
-    margin: .625rem auto;
+    margin: 1.875rem auto .625rem;
     display: grid;
     gap: 1.5625rem;
     grid-template-columns: minmax(0, 70fr) minmax(0, 30fr);
