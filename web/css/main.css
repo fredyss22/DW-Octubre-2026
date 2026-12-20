@@ -298,7 +298,7 @@ main {
     align-items: center;
     padding: .5625rem .9375rem;
     text-decoration: none;
-    border: .0063rem solid var(--color-verderesalto);
+    border: .0063rem solid var(--color-boton);
     border-radius: .3125rem;
     color: var(--color-verderesalto);
     font-size: .9375rem;
@@ -1418,17 +1418,38 @@ main {
 
 .oferta__descripcion {
 
-    display: none;
+    display: grid;
     grid-column: 1 / -1;
-    flex-direction: column;
-    gap: .75rem;
-    padding: 1.25rem;
+    grid-template-rows: 0fr 0fr;
+    gap: 0;
+    padding: 0 1.25rem;
     background-color: var(--color-superficie);
-    border-top: .0625rem solid var(--color-bordes);
+    border-top: .0 solid var(--color-bordes);
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: grid-template-rows .4s ease,
+        opacity .4s ease,
+        padding .4s ease,
+        gap .4s ease,
+        border-top-width .4s ease,
+        visibility .4s ease;
+}
+
+.oferta__descripcion>* {
+
+    min-height: 0;
+    overflow: hidden;
 }
 
 .oferta__juego.activo .oferta__descripcion {
-    display: flex;
+    grid-template-rows: 1fr 1fr;
+    gap: .75rem;
+    padding: 1.25rem;
+    border-top-width: .0625rem;
+    opacity: 1;
+    visibility: visible;
+
 }
 
 .oferta__encabezado {
@@ -1580,9 +1601,9 @@ main {
 
 .registro__frente {
     position: absolute;
-    width: 90%;
+    width: 65%;
     height: auto;
-    top: 7%;
+    top: -8%;
     left: 0.5%;
     opacity: .10;
     z-index: -1;
@@ -1873,6 +1894,21 @@ select:focus-visible {
     outline-offset: 3px;
 }
 
+button,
+a,
+.navegacion__enlace,
+.carrito__boton,
+.pie-pagina__enlace,
+.header-inicio__logo,
+.lightbox .cerrar,
+.oferta-gratis__tarjeta .oferta-gratis__boton {
+
+    transition: background-color .4s ease,
+        color .4s ease, border-color .4s ease,
+        opacity .4s ease, outline-color .4s ease,
+        transform .25s ease;
+}
+
 /* Tablets */
 @media screen and (max-width: 1024px) {
 
@@ -1959,6 +1995,14 @@ select:focus-visible {
     .header-inicio__logo img {
         width: 150px;
         margin: 0;
+    }
+
+    .header-inicio__logo {
+        transition: opacity .3s ease;
+    }
+
+    .header-inicio__logo:hover {
+        opacity: .8;
     }
 
     .usuario {
