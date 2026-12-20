@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/InterVariable.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --color-body: #09132b;
     --color-superficie: #060a16;
@@ -32,7 +40,7 @@ html {
 
 body {
 
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: "Inter", Verdana, Geneva, Tahoma, sans-serif;
     background-color: var(--color-body);
     color: var(--color-texto);
     display: flex;
@@ -40,6 +48,13 @@ body {
     min-height: 100vh;
     width: 100%;
 
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
 }
 
 main {
@@ -827,9 +842,15 @@ main {
     transform: scale(1.1);
 }
 
-.lightbox .grande {
+.lightbox picture {
     width: 85%;
     max-width: 56.25rem;
+    display: flex;
+    justify-content: center;
+}
+
+.lightbox .grande {
+    width: 100%;
     max-height: 70vh;
     object-fit: contain;
     box-shadow: 0 0 3rem 0 var(--color-fondotexto);
