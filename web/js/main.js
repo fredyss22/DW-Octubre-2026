@@ -305,8 +305,8 @@ const imagenLig = document.querySelectorAll('.lightbox__abrir img');
 const lightbox = document.querySelector('.lightbox');
 
 if (lightbox) {
-    const imagenGrande = lightbox.querySelector('.grande');
-    const botonCerrarLig = lightbox.querySelector('.cerrar');
+    const imagenGrande = lightbox.querySelector('.lightbox__imagen');
+    const botonCerrarLig = lightbox.querySelector('.lightbox__cerrar');
 
 
 

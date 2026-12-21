@@ -35,7 +35,8 @@
 
                     <nav class="navegacion">
                         <ul class="navegacion__lista">
-                            <li><a href="index.html" class="navegacion__enlace activo" title="Página inicio">TIENDA</a>
+                            <li><a href="index.html" class="navegacion__enlace navegacion__enlace--activo"
+                                    title="Página inicio">TIENDA</a>
                             </li>
                             <li><a href="categorias.html" class="navegacion__enlace"
                                     title="Página categorías">CATÁLOGO</a></li>
@@ -341,12 +342,13 @@
             </div>
         </div>
         <div class="lightbox">
-            <button class="cerrar" title="Cerrar imagen" type="button" aria-label="Cerrar imagen">
+            <button class="lightbox__cerrar" title="lightbox__cerrar imagen" type="button" aria-label="lightbox__cerrar
+                imagen">
                 X
             </button>
             <picture>
                 <source media="(max-width: 600px)" srcset="images/juegos/jason-lightbox-movil.webp" type="image/webp">
-                <img class="grande" src="images/juegos/jason.webp" alt="Efecto de imagen" loading="lazy">
+                <img class="lightbox__imagen" src="images/juegos/jason.webp" alt="Efecto de imagen" loading="lazy">
             </picture>
         </div>
     </main>

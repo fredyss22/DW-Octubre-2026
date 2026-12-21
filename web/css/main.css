@@ -148,7 +148,7 @@ main {
 
 .indicador:hover,
 .indicador--activo,
-.navegacion__enlace.activo,
+.navegacion__enlace--activo,
 .navegacion__enlace:hover {
 
     color: var(--color-fondotexto);
@@ -858,11 +858,11 @@ main {
 }
 
 
-.lightbox .cerrar:hover {
+.lightbox .lightbox__cerrar:hover {
     transform: scale(.95);
 }
 
-.lightbox .cerrar:active {
+.lightbox .lightbox__cerrar:active {
     transform: scale(1.1);
 }
 
@@ -873,14 +873,14 @@ main {
     justify-content: center;
 }
 
-.lightbox .grande {
+.lightbox .lightbox__imagen {
     width: 100%;
     max-height: 70vh;
     object-fit: contain;
     box-shadow: 0 0 3rem 0 var(--color-fondotexto);
 }
 
-.lightbox .cerrar {
+.lightbox .lightbox__cerrar {
 
     background: var(--color-transparente);
     border: none;
@@ -1150,6 +1150,24 @@ main {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: .625rem
+}
+
+.resena__video-mini iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 2px;
+}
+
+.resena__video-enlace {
+    display: block;
+    text-align: center;
+    font-size: 75rem;
+    color: var(--color-verderesalto);
+    text-decoration: none;
+    padding: 5rem;
 }
 
 .resena__video-mini video {
@@ -1924,7 +1942,7 @@ a,
 .carrito__boton,
 .pie-pagina__enlace,
 .header-inicio__logo,
-.lightbox .cerrar,
+.lightbox .lightbox__cerrar,
 .oferta-gratis__tarjeta .oferta-gratis__boton {
 
     transition: background-color .4s ease,
