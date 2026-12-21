@@ -160,3 +160,43 @@ footer {
     justify-items: center;
     gap: 2rem;
 }
+
+/*about*/
+
+
+/*posters*/
+
+.categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+    padding: 40px 0;
+
+}
+
+.categorias-noticia {
+    overflow: hidden;
+    padding: .75rem;
+    background-color: rgb(194, 189, 189);
+    border-radius: .75rem;
+    overflow: hidden;
+    box-shadow: 0 .1875rem .625rem rgb(20, 20, 20);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3 ease, box-shadow 0.3 ease;
+}
+
+.imagen-categoria {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: .625rem;
+
+}
+
+.imagen-categoria:hover {
+    transform: translateY(-.3125rem);
+    box-shadow: 0 .625rem 25px black;
+}
