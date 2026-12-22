@@ -885,6 +885,8 @@ main {
     color: var(--color-texto);
     font-size: 2rem;
     cursor: pointer;
+    align-items: right;
+    justify-content: right;
     transition: transform .2s ease;
 }
 
