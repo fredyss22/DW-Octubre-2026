@@ -15,7 +15,7 @@ body {
 }
 
 header {
-    background-color: black;
+    background-color: #927c6d;
     padding: 1.25rem 40px;
     display: flex;
     justify-content: space-between;
@@ -33,7 +33,7 @@ nav ul {
 }
 
 nav a {
-    color: #C7D5E0;
+    color: #3a3430;
     text-decoration: none;
     padding: .625rem;
     display: block;
@@ -43,8 +43,8 @@ nav a {
 }
 
 nav a:hover {
-    color: #deeef7;
-    background-color: #767776;
+    color: #927c6d;
+    background-color: #ebd4c4;
 }
 
 .pagina-dia40 {
@@ -64,7 +64,7 @@ nav a:hover {
 }
 
 .pagina-dia40 a:focus {
-    outline: .1875rem solid #2673b8;
+    outline: .1875rem solid #d26a43;
     outline-offset: .1875rem;
 }
 
@@ -113,7 +113,7 @@ footer {
     top: 50%;
     left: 5%;
     transform: translateY(-50%);
-    background-color: black;
+    background-color: #927c6d;
     color: white;
     padding: 14px 32px;
     border-radius: 5px;
