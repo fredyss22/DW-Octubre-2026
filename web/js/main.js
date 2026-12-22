@@ -105,8 +105,13 @@ if (document.querySelector(".exhibicion-juego__principal")) {
     let indiceImagenInd = 0;
     let temporizadorInd;
     let animacionImagenInd;
+    let cambioImagenInd = false;
+
 
     function animarCarrusel() {
+        if (!cambioImagenInd) return;
+
+        cambioImagenInd = false;
         animacionImagenInd?.cancel();
         animacionImagenInd = imagenPrincipalInd.animate(
             [{ transform: "translateX(100%)" }, { transform: "translateX(0)" }], { duration: 500, easing: "ease-out" }
@@ -118,8 +123,16 @@ if (document.querySelector(".exhibicion-juego__principal")) {
         const rutaImagen = juego.imagenes[indiceImagenInd];
         const fuenteMovil = document.querySelector(".exhibicion-juego__principal source");
 
-        fuenteMovil.srcset = rutaImagen.replace(".webp", "-movil.webp");
-        imagenPrincipalInd.src = rutaImagen;
+        const rutaMovil = rutaImagen.replace(".webp", "-movil.webp");
+
+        if (imagenPrincipalInd.getAttribute("src") !== rutaImagen ||
+            fuenteMovil.getAttribute("srcset") !== rutaMovil) {
+
+            cambioImagenInd = true;
+            fuenteMovil.srcset = rutaMovil;
+            imagenPrincipalInd.src = rutaImagen;
+        }
+
         imagenPrincipalInd.alt = `${juego.nombre} - Imagen ${indiceImagenInd + 1}`;
     }
 
@@ -412,7 +425,8 @@ if (contenedorCarrito) {
         mostrarCarrito();
     }
 
-    function crearCarrito(juego) {
+    function crearCarrito(juego, indice) {
+
         const tarjeta = plantillaTarjeta.content.cloneNode(true);
         const tieneDescuento = juego.descuento > 0;
         const precioFinal = juego.precio * (1 - juego.descuento / 100);
@@ -420,6 +434,7 @@ if (contenedorCarrito) {
         //imagen 
 
         const imagen = tarjeta.querySelector('.juego-carrito__imagen');
+        imagen.loading = indice === 0 ? "eager" : "lazy";
         imagen.src = juego.imagenes[0];
         imagen.alt = juego.nombre;
         tarjeta.querySelector('source').srcset = juego.imagenes[0].replace(".webp", "-movil.webp");
@@ -454,7 +469,7 @@ if (contenedorCarrito) {
         contenedorCarrito.querySelectorAll('.juego-carrito').forEach(tarjeta => tarjeta.remove());
         mensajeVacio.hidden = listaJuegos.length > 0;
 
-        const tarjetasCreadas = listaJuegos.map(juego => crearCarrito(juego));
+        const tarjetasCreadas = listaJuegos.map(crearCarrito);
         contenedorCarrito.append(...tarjetasCreadas);
 
         actualizarResumen();

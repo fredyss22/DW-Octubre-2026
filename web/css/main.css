@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Inter";
-    src: url("../fonts/InterVariable.woff2") format("woff2");
+    src: url("../fonts/InterVariable-latin.woff2") format("woff2");
     font-weight: 100 900;
     font-style: normal;
     font-display: swap;
@@ -369,6 +369,7 @@ main {
     align-items: center;
     margin: .75rem 0 0;
     gap: .75rem;
+    list-style: none;
 }
 
 .redes-sociales a:hover svg {
@@ -837,13 +838,14 @@ main {
 .lightbox {
     position: fixed;
     background-color: var(--color-transparente);
-    display: flex;
+    display: grid;
+    grid-template-columns: min(85%, 56.25rem);
+    align-content: center;
     justify-content: center;
     align-items: center;
     z-index: 100;
     inset: 0;
     gap: 1rem;
-    flex-direction: column;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -867,7 +869,7 @@ main {
 }
 
 .lightbox picture {
-    width: 85%;
+    width: 100%;
     max-width: 56.25rem;
     display: flex;
     justify-content: center;
@@ -887,8 +889,7 @@ main {
     color: var(--color-texto);
     font-size: 2rem;
     cursor: pointer;
-    align-items: right;
-    justify-content: right;
+    justify-self: end;
     transition: transform .2s ease;
 }
 
@@ -2023,7 +2024,6 @@ a,
 }
 
 /*tablets*/
-/* Responsive menú hamburguesa */
 @media (max-width: 920px) {
     .header-inicio__superior {
         position: relative;
@@ -2207,6 +2207,16 @@ a,
     height: 2.75rem;
     justify-content: center;
     align-items: center;
+    border-radius: .25rem;
+    transition: background-color .3s ease, transform .2s ease;
+}
+
+.header-inicio__menu-boton:hover {
+    background-color: var(--color-boton);
+}
+
+.header-inicio__menu-boton:active {
+    transform: scale(.95);
 }
 
 .header-inicio__menu-boton span,
@@ -2258,6 +2268,20 @@ a,
         flex-direction: column;
         background-color: var(--color-superficie);
         padding: .625rem;
+    }
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        width: .0625rem;
+        height: .0625rem;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    #menu-toggle:focus-visible+.header-inicio__menu-boton {
+        outline: .125rem solid var(--color-verderesalto);
+        outline-offset: .1875rem;
     }
 
     #menu-toggle:checked~.navegacion--desplegable {
