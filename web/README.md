@@ -1,14 +1,14 @@
 # DW-Octubre-2026 - Nexusstore
 
-La págna Nexusstore es un proyecto práctico de desarrollo web que simula una tienda de videojuegos, se incluye un catálogo de juegos  con filtros, ofertas, reseña un carrito de compra y una página de registro.
+La página Nexusstore es un proyecto práctico de desarrollo web que simula una tienda de videojuegos, se incluye un catálogo de juegos  con filtros, ofertas, reseña, un carrito de compra y una página de registro.
 
-El proyecto está desarrollado con HTML, CSS y JavaScrip, se comparte la hoja de estilos css/main.css y el archivo javascript js/main.js para todas las páginas.
+El proyecto está desarrollado con HTML, CSS y JavaScript, se comparte la hoja de estilos css/main.css y el archivo javascript js/main.js para todas las páginas.
 
 ### Interacciones
 
 ## Todas las páginas 
 
--Menú desplegable de usuario, el botón de perfil alterna la clase activo, al hacer clic afuera del meú esste se cierra
+-Menú desplegable de usuario, el botón de perfil alterna la clase activo, al hacer clic a fuera del menú este se cierra
 
 -Contador del carrito, lee el número de videojuegos añadidos desde el carrusel.
 
@@ -28,17 +28,17 @@ El proyecto está desarrollado con HTML, CSS y JavaScrip, se comparte la hoja de
 
 ## Página de ofertas ofertas.html
 
--Los tabs permiten visualizar las tres filas de juegos, Destacados,Más vendidos  y ofertas de la semana.
+-Los tabs permiten visualizar las tres filas de juegos, Destacados,Más vendidos y ofertas de la semana.
 
--El boton ver detalles despliega la descripción y la categoría del juego.
+-El botón ver detalles despliega la descripción y la categoría del juego.
 
 ## Página de registro registro.html
 
--El formulario ejemplo de la página con un efecto parallax con un fondo y un GIFT los cuales mantienen una opacidad.
+-Formulario ejemplo de la página con un efecto parallax con un fondo y un GIF los cuales mantienen una opacidad.
 
 ## Página del carrito
 
-Se almacenan los juegos , genera sus tarjetas dinámicamente, tien el boton eliminar el juego del carrito y se obtiene un resumen de compra.
+Se almacenan los juegos , genera sus tarjetas dinámicamente, tiene el botón eliminar el juego del carrito y se obtiene un resumen de compra.
 
 ### Bloques terminados desde la PEC4 
 
@@ -65,10 +65,14 @@ web2/
 ├── images/
 └── README.md
 ```
-## Optimizaciones  
+## Optimizaciones Y mejoras 
 
--Imagenes responsive y optimizadas en formato webp
+-Imágenes responsive y optimizadas en formato webp
 -Carga diferida con loading=lazy  
 -Tipografía añadida
--Diseño responsive
+-Diseño responsive mejorado
+-Movimiento del carrucel
+-Se agregó menú hamburguesa 
+-Mejora en el ligthbox
+
 
